@@ -45,6 +45,11 @@ CUM = 1
 IMIT = 1
 TEACH = 1          # 0: no teaching possible (t forced to 0)
 T_FIXED = -1.0     # >= 0: every agent's t is fixed at this value (no evolution of t)
+SEED_N = 0         # batch 31: the first SEED_N founders get teaching gene SEED_T (if SEED_T >= 0) and, after their
+SEED_T = -1.0      #   generation-0 life, know the first SEED_K recipe steps. 0 / -1 / 0 = off (batches 20-28)
+SEED_K = 0
+JUMP_P = 0.0       # batch 35: each birth's mutation of t is, with prob JUMP_P, drawn with SD JUMP_SD instead of SD_T
+JUMP_SD = 0.0      #   (0 = off: no extra random draws, batches 20-34 unchanged)
 STRICT_BUDGET = 0  # 1 (batch 27, red team M1): social learning stops when the learner's T trials are spent;
                    # 0 (batches 20-26): every demonstrated step is received, the charge is capped at T
 ARMS = {
@@ -106,6 +111,10 @@ def run(tag, gens, od):
     know = np.zeros((N, D), bool)
     for i in range(N):  # generation 0: individual learning only
         know[i] = life(rng, know[i], float(T))
+    if SEED_N > 0:  # batch 31 founder seeding (no random draws, so other streams are unchanged)
+        if SEED_T >= 0:
+            t[:SEED_N] = SEED_T
+        know[:SEED_N, :SEED_K] = True
     score = np.array([score_of(k) for k in know], float)
     os.makedirs(od, exist_ok=True)
     lg = open(os.path.join(od, "log.csv"), "w", newline=""); cw = csv.writer(lg); cw.writerow(LOG_COLS)
@@ -115,7 +124,13 @@ def run(tag, gens, od):
         # fecundity of generation g-1: score + BASE - K_T * t (the expected teaching effort, paid up front)
         fec = np.maximum(score + BASE - (K_T * t if TEACH else 0.0), FLOOR)
         par = rng.choice(N, N, p=fec / fec.sum())
-        t_new = np.clip(t[par] + rng.normal(0, SD_T, N), 0.0, 1.0) if evo else t[par].copy()
+        if evo and JUMP_P > 0:  # batch 35: mixture kernel (rare large jumps)
+            eps = rng.normal(0, SD_T, N)
+            jmp = rng.random(N) < JUMP_P
+            eps[jmp] = rng.normal(0, JUMP_SD, int(jmp.sum()))
+            t_new = np.clip(t[par] + eps, 0.0, 1.0)
+        else:
+            t_new = np.clip(t[par] + rng.normal(0, SD_T, N), 0.0, 1.0) if evo else t[par].copy()
         know_new = np.zeros((N, D), bool)
         n_taught, transmitted = 0, 0.0
         for i in range(N):

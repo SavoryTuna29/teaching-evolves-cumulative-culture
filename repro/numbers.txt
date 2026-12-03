@@ -1,4 +1,18 @@
-C.sha.k3_sim.py.b27_k3_strict_budget {"matches_registered": true, "match": "raw"}
+C.sha.k3_sim_b27.py.b27_k3_strict_budget {"matches_registered": true, "match": "raw"}
+C.sha.k3_sim_b31.py.b31_k3_escape_mechanism {"matches_registered": true, "match": "raw"}
+C.sha.k3_sim.py.b35_k3_jump_kernel {"matches_registered": true, "match": "raw"}
+C.sha.b31_score.py.b31_k3_escape_mechanism {"matches_registered": true, "match": "lf"}
+C.sha.mancheck_b31.json.b31_k3_escape_mechanism {"matches_registered": true, "match": "raw"}
+C.sha.b31_queue_msi.json.b31_k3_escape_mechanism {"matches_registered": true, "match": "raw"}
+C.sha.b31_k3_escape_mechanism.md.b31_k3_escape_mechanism {"matches_registered": true, "match": "raw"}
+C.sha.b34_score.py.b34_k3_supply_by_N {"matches_registered": true, "match": "lf"}
+C.sha.mancheck_b34.json.b34_k3_supply_by_N {"matches_registered": true, "match": "raw"}
+C.sha.b34_queue_msi.json.b34_k3_supply_by_N {"matches_registered": true, "match": "raw"}
+C.sha.b34_k3_supply_by_N.md.b34_k3_supply_by_N {"matches_registered": true, "match": "raw"}
+C.sha.b35_score.py.b35_k3_jump_kernel {"matches_registered": true, "match": "raw"}
+C.sha.mancheck_b35.json.b35_k3_jump_kernel {"matches_registered": true, "match": "raw"}
+C.sha.b35_queue_msi.json.b35_k3_jump_kernel {"matches_registered": true, "match": "raw"}
+C.sha.b35_k3_jump_kernel.md.b35_k3_jump_kernel {"matches_registered": true, "match": "raw"}
 C.sha.k3_sim_b20.py.b20_k3_teaching {"matches_registered": true, "match": "raw"}
 C.sha.b27_score.py.b27_k3_strict_budget {"matches_registered": true, "match": "lf"}
 C.sha.b28_score.py.b28_k3_popsize {"matches_registered": true, "match": "lf"}
@@ -360,6 +374,183 @@ U.reported.nc_N50.escaped 0
 U.reported.nc_N50.max_t 0.189
 U.reported.nc_N200.escaped 0
 U.reported.nc_N200.max_t 0.126
+M.mancheck {"passed": true, "lines": ["PASS BASE vs SD10: 30 paired runs, byte-identical: 0 (allowed 0%) ", "PASS BASE vs SD025: 30 paired runs, byte-identical: 0 (allowed 0%) ", "PASS BASE vs SEEDT: 30 paired runs, byte-identical: 0 (allowed 0%) ", "PASS BASE vs SEEDTK: 30 paired runs, byte-identical: 0 (allowed 0%) ", "PASS BASE vs SEEDK: 30 paired runs, byte-identical: 0 (allowed 0%) ", "MANIPULATION CHECK PASSED"]}
+M.verdicts.P-1 "HIT"
+M.verdicts.P-2 "HIT"
+M.verdicts.P-3 "HIT"
+M.verdicts.P-4 "HIT"
+M.contrasts.P-1 {"mean": 0.7666666666666667, "ci": [0.6, 0.9], "verdict": "HIT"}
+M.contrasts.P-2 {"mean": 0.8666666666666667, "ci": [0.7333333333333333, 0.9666666666666667], "verdict": "HIT"}
+M.contrasts.P-3 {"mean": 0.6666666666666666, "ci": [0.5, 0.8333333333333334], "verdict": "HIT"}
+M.contrasts.P-4 {"mean": 0.9333333333333333, "ci": [0.8333333333333334, 1.0], "verdict": "HIT"}
+M.arms.BASE.E100 0.23333333333333334
+M.arms.BASE.HIGH300 0.4666666666666667
+M.arms.BASE.HIGH1000 0.8
+M.arms.BASE.median_escape 323.5
+M.arms.BASE.survival.0 1.0
+M.arms.BASE.survival.10 1.0
+M.arms.BASE.survival.50 0.9333333333333333
+M.arms.BASE.survival.100 0.7666666666666667
+M.arms.BASE.survival.200 0.6
+M.arms.BASE.survival.300 0.5333333333333333
+M.arms.BASE.survival.500 0.43333333333333335
+M.arms.BASE.survival.1000 0.2
+M.arms.BASE.t_gen1_10 0.08161353333333334
+M.arms.SD10.E100 0.7666666666666667
+M.arms.SD10.HIGH300 0.9666666666666667
+M.arms.SD10.HIGH1000 1.0
+M.arms.SD10.median_escape 69.5
+M.arms.SD10.survival.0 1.0
+M.arms.SD10.survival.10 1.0
+M.arms.SD10.survival.50 0.6
+M.arms.SD10.survival.100 0.23333333333333334
+M.arms.SD10.survival.200 0.06666666666666667
+M.arms.SD10.survival.300 0.0
+M.arms.SD10.survival.500 0.0
+M.arms.SD10.survival.1000 0.0
+M.arms.SD10.t_gen1_10 0.09807526666666666
+M.arms.SD025.E100 0.0
+M.arms.SD025.HIGH300 0.06666666666666667
+M.arms.SD025.HIGH1000 0.06666666666666667
+M.arms.SD025.median_escape Infinity
+M.arms.SD025.survival.0 1.0
+M.arms.SD025.survival.10 1.0
+M.arms.SD025.survival.50 1.0
+M.arms.SD025.survival.100 1.0
+M.arms.SD025.survival.200 0.9333333333333333
+M.arms.SD025.survival.300 0.9333333333333333
+M.arms.SD025.survival.500 0.9333333333333333
+M.arms.SD025.survival.1000 0.9333333333333333
+M.arms.SD025.t_gen1_10 0.08696809999999999
+M.arms.SEEDT.E100 0.13333333333333333
+M.arms.SEEDT.HIGH300 0.43333333333333335
+M.arms.SEEDT.HIGH1000 0.9666666666666667
+M.arms.SEEDT.median_escape 340.0
+M.arms.SEEDT.survival.0 1.0
+M.arms.SEEDT.survival.10 1.0
+M.arms.SEEDT.survival.50 0.9333333333333333
+M.arms.SEEDT.survival.100 0.8666666666666667
+M.arms.SEEDT.survival.200 0.7333333333333333
+M.arms.SEEDT.survival.300 0.5666666666666667
+M.arms.SEEDT.survival.500 0.3333333333333333
+M.arms.SEEDT.survival.1000 0.03333333333333333
+M.arms.SEEDT.t_gen1_10 0.08061839999999999
+M.arms.SEEDTK.E100 1.0
+M.arms.SEEDTK.HIGH300 1.0
+M.arms.SEEDTK.HIGH1000 1.0
+M.arms.SEEDTK.median_escape 1.0
+M.arms.SEEDTK.survival.0 1.0
+M.arms.SEEDTK.survival.10 0.0
+M.arms.SEEDTK.survival.50 0.0
+M.arms.SEEDTK.survival.100 0.0
+M.arms.SEEDTK.survival.200 0.0
+M.arms.SEEDTK.survival.300 0.0
+M.arms.SEEDTK.survival.500 0.0
+M.arms.SEEDTK.survival.1000 0.0
+M.arms.SEEDTK.t_gen1_10 0.8673793
+M.arms.SEEDK.E100 0.3333333333333333
+M.arms.SEEDK.HIGH300 0.4
+M.arms.SEEDK.HIGH1000 0.9333333333333333
+M.arms.SEEDK.median_escape 342.0
+M.arms.SEEDK.survival.0 1.0
+M.arms.SEEDK.survival.10 1.0
+M.arms.SEEDK.survival.50 0.7666666666666667
+M.arms.SEEDK.survival.100 0.6666666666666666
+M.arms.SEEDK.survival.200 0.6
+M.arms.SEEDK.survival.300 0.5666666666666667
+M.arms.SEEDK.survival.500 0.3
+M.arms.SEEDK.survival.1000 0.06666666666666667
+M.arms.SEEDK.t_gen1_10 0.09712613333333334
+Y.mancheck {"passed": true, "lines": ["PASS S025_N50 vs S10_N50: 30 paired runs, byte-identical: 0 (allowed 0%) ", "PASS S025_N200 vs S10_N200: 30 paired runs, byte-identical: 0 (allowed 0%) ", "PASS S025_N50 vs S025_N200: 30 paired runs, byte-identical: 0 (allowed 0%) ", "PASS S05_N50 vs S05_N200: 30 paired runs, byte-identical: 0 (allowed 0%) ", "PASS S10_N50 vs S10_N200: 30 paired runs, byte-identical: 0 (allowed 0%) ", "MANIPULATION CHECK PASSED"]}
+Y.verdicts.P-1 "HIT"
+Y.verdicts.P-2 "HIT"
+Y.verdicts.P-3 "miss"
+Y.contrasts.P-1 {"mean": 0.9, "ci": [0.7666666666666667, 1.0], "verdict": "HIT"}
+Y.contrasts.P-2 {"mean": 0.9666666666666667, "ci": [0.9, 1.0], "verdict": "HIT"}
+Y.contrasts.P-3 {"mean": -0.06666666666666667, "ci": [-0.16666666666666666, 0.0], "verdict": "miss"}
+Y.arms.S025_N50.HIGH300 0.0
+Y.arms.S025_N50.HIGH1000 0.1
+Y.arms.S025_N50.median_escape Infinity
+Y.arms.S025_N50.escaped 3
+Y.arms.S025_N200.HIGH300 0.0
+Y.arms.S025_N200.HIGH1000 0.03333333333333333
+Y.arms.S025_N200.median_escape Infinity
+Y.arms.S025_N200.escaped 1
+Y.arms.S05_N50.HIGH300 0.3333333333333333
+Y.arms.S05_N50.HIGH1000 0.7333333333333333
+Y.arms.S05_N50.median_escape 554.0
+Y.arms.S05_N50.escaped 23
+Y.arms.S05_N200.HIGH300 0.5666666666666667
+Y.arms.S05_N200.HIGH1000 0.9666666666666667
+Y.arms.S05_N200.median_escape 220.0
+Y.arms.S05_N200.escaped 29
+Y.arms.S10_N50.HIGH300 0.9333333333333333
+Y.arms.S10_N50.HIGH1000 1.0
+Y.arms.S10_N50.median_escape 52.0
+Y.arms.S10_N50.escaped 30
+Y.arms.S10_N200.HIGH300 1.0
+Y.arms.S10_N200.HIGH1000 1.0
+Y.arms.S10_N200.median_escape 52.0
+Y.arms.S10_N200.escaped 30
+J.mancheck {"passed": true, "lines": ["PASS G051 vs J05: 30 paired runs, byte-identical: 0 (allowed 0%) ", "PASS G025 vs J05: 30 paired runs, byte-identical: 0 (allowed 0%) ", "PASS J05 vs J0125: 30 paired runs, byte-identical: 0 (allowed 0%) ", "MANIPULATION CHECK PASSED"]}
+J.verdicts.P-1 "miss"
+J.verdicts.P-2 "HIT"
+J.verdicts.P-3 "miss"
+J.contrasts.P-1 {"mean": -0.4666666666666667, "ci": [-0.6666666666666666, -0.23333333333333334], "verdict": "miss"}
+J.contrasts.P-2 {"mean": 0.6333333333333333, "ci": [0.4, 0.8333333333333334], "verdict": "HIT"}
+J.contrasts.P-3 {"mean": -0.03333333333333333, "ci": [-0.2, 0.13333333333333333], "verdict": "miss"}
+J.arms.G025.HIGH300 0.03333333333333333
+J.arms.G025.HIGH1000 0.06666666666666667
+J.arms.G025.median_escape Infinity
+J.arms.G025.escaped 2
+J.arms.G051.HIGH300 0.6333333333333333
+J.arms.G051.HIGH1000 0.8666666666666667
+J.arms.G051.median_escape 209.5
+J.arms.G051.escaped 26
+J.arms.J05.HIGH300 0.16666666666666666
+J.arms.J05.HIGH1000 0.7
+J.arms.J05.median_escape 714.5
+J.arms.J05.escaped 21
+J.arms.J0125.HIGH300 0.13333333333333333
+J.arms.J0125.HIGH1000 0.5333333333333333
+J.arms.J0125.median_escape 895.0
+J.arms.J0125.escaped 16
+V.lowstate.b31.BASE.t 0.0736
+V.lowstate.b31.BASE.n 21
+V.lowstate.b31.SD10.t 0.1051
+V.lowstate.b31.SD10.n 5
+V.lowstate.b31.SD025.t 0.0502
+V.lowstate.b31.SD025.n 29
+V.lowstate.b31.SEEDT.t 0.0744
+V.lowstate.b31.SEEDT.n 24
+V.lowstate.b31.SEEDK.t 0.0749
+V.lowstate.b31.SEEDK.n 19
+V.lowstate.b34.S025_N50.t 0.0506
+V.lowstate.b34.S025_N50.n 30
+V.lowstate.b34.S025_N200.t 0.0499
+V.lowstate.b34.S025_N200.n 30
+V.lowstate.b34.S05_N50.t 0.0754
+V.lowstate.b34.S05_N50.n 23
+V.lowstate.b34.S05_N200.t 0.0738
+V.lowstate.b34.S05_N200.n 22
+V.lowstate.b34.S10_N50.t 0.1093
+V.lowstate.b34.S10_N50.n 5
+V.lowstate.b34.S10_N200.t null
+V.lowstate.b34.S10_N200.n 0
+V.lowstate.b35.G025.t 0.0501
+V.lowstate.b35.G025.n 29
+V.lowstate.b35.G051.t 0.0752
+V.lowstate.b35.G051.n 24
+V.lowstate.b35.J05.t 0.0566
+V.lowstate.b35.J05.n 27
+V.lowstate.b35.J0125.t 0.052
+V.lowstate.b35.J0125.n 28
+V.tail.b34.S10_N50.q90 193.10000000000002
+V.tail.b34.S10_N50.max 632.0
+V.tail.b34.S10_N50.mean 95.0
+V.tail.b34.S10_N200.q90 92.60000000000001
+V.tail.b34.S10_N200.max 102.0
+V.tail.b34.S10_N200.mean 57.1
 T.HIGH.n 43
 T.HIGH.t_early 0.07820890365448506
 T.HIGH.score_early 32.35745293466224
@@ -469,4 +660,4 @@ R.b27.cum_K60_escape.median 448.5
 R.b27_K60_binom_p 0.021
 R.b28_fisher.N50_vs_N200 0.01
 R.b28_fisher.N100_vs_N200 0.08
-C.jobs {"20": 40, "22": 30, "24": 10, "26": 10, "27": 40, "27e": 10, "28": 9, "28b": 4}
+C.jobs {"20": 40, "22": 30, "24": 10, "26": 10, "27": 40, "27e": 10, "28": 9, "28b": 4, "31": 18, "34": 18, "35": 12}

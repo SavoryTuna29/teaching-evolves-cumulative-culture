@@ -1,0 +1,33 @@
+{
+ "exp": "K3",
+ "arm": "TEVO",
+ "tag": "_b35s25",
+ "gens": 1000,
+ "code_crc32": 1425838870,
+ "consts": {
+  "D": 300,
+  "A": 8,
+  "T": 40,
+  "N": 100,
+  "TOUR": 3,
+  "F_I": 0.9,
+  "C_I": 0.5,
+  "F_T": 0.99,
+  "C_T": 0.1,
+  "K_T": 60.0,
+  "BASE": 1.0,
+  "FLOOR": 0.01,
+  "SD_T": 0.0509,
+  "T0": 0.1,
+  "CUM": 1,
+  "IMIT": 1,
+  "TEACH": 1,
+  "T_FIXED": -1.0,
+  "SEED_N": 0,
+  "SEED_T": -1.0,
+  "SEED_K": 0,
+  "JUMP_P": 0.0,
+  "JUMP_SD": 0.0,
+  "STRICT_BUDGET": 1
+ }
+}

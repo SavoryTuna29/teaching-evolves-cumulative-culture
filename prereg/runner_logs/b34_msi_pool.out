@@ -1,0 +1,41 @@
+09:31:27 remote pool start: 18 jobs 
+09:31:30 checkout sync msi 32b7e87f want 32b7e87f OK
+09:31:30 start k3_S025_N200_b34_0 cpu on msi (free 11.1 GB) commit 32b7e87f  threads=1
+09:33:00 start k3_S025_N200_b34_1 cpu on msi (free 11.1 GB) commit 32b7e87f  threads=1
+09:34:31 start k3_S025_N200_b34_2 cpu on msi (free 11.1 GB) commit 32b7e87f  threads=1
+09:36:59 done k3_S025_N200_b34_0 on msi 5.5 min
+09:36:59 start k3_S05_N200_b34_0 cpu on msi (free 11.1 GB) commit 32b7e87f  threads=1
+09:38:37 done k3_S025_N200_b34_1 on msi 5.6 min
+09:38:39 checkout sync msi 0e2a2cdf want 0e2a2cdf OK
+09:38:39 start k3_S05_N200_b34_1 cpu on msi (free 11.0 GB) commit 0e2a2cdf  threads=1
+09:40:07 done k3_S025_N200_b34_2 on msi 5.6 min
+09:40:18 start k3_S05_N200_b34_2 cpu on msi (free 11.0 GB) commit 0e2a2cdf  threads=1
+09:42:06 done k3_S05_N200_b34_0 on msi 5.1 min
+09:42:06 start k3_S10_N200_b34_0 cpu on msi (free 11.0 GB) commit 0e2a2cdf  threads=1
+09:43:34 done k3_S05_N200_b34_1 on msi 4.9 min
+09:43:44 start k3_S10_N200_b34_1 cpu on msi (free 11.0 GB) commit 0e2a2cdf  threads=1
+09:45:12 done k3_S05_N200_b34_2 on msi 4.9 min
+09:45:23 start k3_S10_N200_b34_2 cpu on msi (free 11.0 GB) commit 0e2a2cdf  threads=1
+09:46:41 done k3_S10_N200_b34_0 on msi 4.6 min
+09:47:01 start k3_S025_N50_b34_0 cpu on msi (free 11.0 GB) commit 0e2a2cdf  threads=1
+09:48:19 done k3_S10_N200_b34_1 on msi 4.6 min
+09:48:36 done k3_S025_N50_b34_0 on msi 1.6 min
+09:48:37 start k3_S025_N50_b34_1 cpu on msi (free 11.1 GB) commit 0e2a2cdf  threads=1
+09:49:54 done k3_S10_N200_b34_2 on msi 4.5 min
+09:50:11 done k3_S025_N50_b34_1 on msi 1.6 min
+09:50:12 start k3_S025_N50_b34_2 cpu on msi (free 11.1 GB) commit 0e2a2cdf  threads=1
+09:51:49 done k3_S025_N50_b34_2 on msi 1.6 min
+09:51:50 start k3_S05_N50_b34_0 cpu on msi (free 11.1 GB) commit 0e2a2cdf  threads=1
+09:53:17 done k3_S05_N50_b34_0 on msi 1.5 min
+09:53:28 start k3_S05_N50_b34_1 cpu on msi (free 11.1 GB) commit 0e2a2cdf  threads=1
+09:54:56 done k3_S05_N50_b34_1 on msi 1.5 min
+09:55:08 checkout sync msi 03309f08 want 03309f08 OK
+09:55:08 start k3_S05_N50_b34_2 cpu on msi (free 11.1 GB) commit 03309f08  threads=1
+09:56:35 done k3_S05_N50_b34_2 on msi 1.5 min
+09:56:46 start k3_S10_N50_b34_0 cpu on msi (free 11.1 GB) commit 03309f08  threads=1
+09:58:03 done k3_S10_N50_b34_0 on msi 1.3 min
+09:58:24 start k3_S10_N50_b34_1 cpu on msi (free 11.1 GB) commit 03309f08  threads=1
+09:59:42 done k3_S10_N50_b34_1 on msi 1.3 min
+10:00:02 start k3_S10_N50_b34_2 cpu on msi (free 11.1 GB) commit 03309f08  threads=1
+10:01:20 done k3_S10_N50_b34_2 on msi 1.3 min
+10:01:30 ACCOUNT submitted 18 | completed 18 {'msi': 18} | failed 0 | missing 0

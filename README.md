@@ -7,7 +7,7 @@ Paper, data, code and pre-registrations for a small, pre-registered agent-based 
 Anthropic was not involved in this work and does not endorse it; 'Claude' names the model used.
 
 - `paper.md` / `paper.pdf`: the paper.
-- `prereg/`: the seven pre-registrations (batches 20, 22, 24, 26, 27, 28 and 28b) with hash files, manipulation-check
+- `prereg/`: the ten pre-registrations (batches 20, 22, 24, 26, 27, 28, 28b and, in version 2, 31, 34 and 35) with hash files, manipulation-check
   specs, results notes and errata, the batch 24 deviation note, the batch 27 channel audit, the prereg checklist and the runner logs.
 - `reviews/`: red-team review 1 and the responses.
 - `repro/`: the simulator (`k3_sim.py`, with the corrected budget rule; `k3_sim_b20.py`, the original file of batches

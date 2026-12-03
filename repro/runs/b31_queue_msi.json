@@ -1,0 +1,407 @@
+[
+ {
+  "out": "k3_BASE_b31_0",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s00,_b31s01,_b31s02,_b31s03,_b31s04,_b31s05,_b31s06,_b31s07,_b31s08,_b31s09",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100"
+  ]
+ },
+ {
+  "out": "k3_BASE_b31_1",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s10,_b31s11,_b31s12,_b31s13,_b31s14,_b31s15,_b31s16,_b31s17,_b31s18,_b31s19",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100"
+  ]
+ },
+ {
+  "out": "k3_BASE_b31_2",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s20,_b31s21,_b31s22,_b31s23,_b31s24,_b31s25,_b31s26,_b31s27,_b31s28,_b31s29",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100"
+  ]
+ },
+ {
+  "out": "k3_SD10_b31_0",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s00,_b31s01,_b31s02,_b31s03,_b31s04,_b31s05,_b31s06,_b31s07,_b31s08,_b31s09",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100",
+   "SD_T=0.1"
+  ]
+ },
+ {
+  "out": "k3_SD10_b31_1",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s10,_b31s11,_b31s12,_b31s13,_b31s14,_b31s15,_b31s16,_b31s17,_b31s18,_b31s19",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100",
+   "SD_T=0.1"
+  ]
+ },
+ {
+  "out": "k3_SD10_b31_2",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s20,_b31s21,_b31s22,_b31s23,_b31s24,_b31s25,_b31s26,_b31s27,_b31s28,_b31s29",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100",
+   "SD_T=0.1"
+  ]
+ },
+ {
+  "out": "k3_SD025_b31_0",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s00,_b31s01,_b31s02,_b31s03,_b31s04,_b31s05,_b31s06,_b31s07,_b31s08,_b31s09",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100",
+   "SD_T=0.025"
+  ]
+ },
+ {
+  "out": "k3_SD025_b31_1",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s10,_b31s11,_b31s12,_b31s13,_b31s14,_b31s15,_b31s16,_b31s17,_b31s18,_b31s19",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100",
+   "SD_T=0.025"
+  ]
+ },
+ {
+  "out": "k3_SD025_b31_2",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s20,_b31s21,_b31s22,_b31s23,_b31s24,_b31s25,_b31s26,_b31s27,_b31s28,_b31s29",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100",
+   "SD_T=0.025"
+  ]
+ },
+ {
+  "out": "k3_SEEDT_b31_0",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s00,_b31s01,_b31s02,_b31s03,_b31s04,_b31s05,_b31s06,_b31s07,_b31s08,_b31s09",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100",
+   "SEED_N=10",
+   "SEED_T=0.9"
+  ]
+ },
+ {
+  "out": "k3_SEEDT_b31_1",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s10,_b31s11,_b31s12,_b31s13,_b31s14,_b31s15,_b31s16,_b31s17,_b31s18,_b31s19",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100",
+   "SEED_N=10",
+   "SEED_T=0.9"
+  ]
+ },
+ {
+  "out": "k3_SEEDT_b31_2",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s20,_b31s21,_b31s22,_b31s23,_b31s24,_b31s25,_b31s26,_b31s27,_b31s28,_b31s29",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100",
+   "SEED_N=10",
+   "SEED_T=0.9"
+  ]
+ },
+ {
+  "out": "k3_SEEDTK_b31_0",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s00,_b31s01,_b31s02,_b31s03,_b31s04,_b31s05,_b31s06,_b31s07,_b31s08,_b31s09",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100",
+   "SEED_N=10",
+   "SEED_T=0.9",
+   "SEED_K=150"
+  ]
+ },
+ {
+  "out": "k3_SEEDTK_b31_1",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s10,_b31s11,_b31s12,_b31s13,_b31s14,_b31s15,_b31s16,_b31s17,_b31s18,_b31s19",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100",
+   "SEED_N=10",
+   "SEED_T=0.9",
+   "SEED_K=150"
+  ]
+ },
+ {
+  "out": "k3_SEEDTK_b31_2",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s20,_b31s21,_b31s22,_b31s23,_b31s24,_b31s25,_b31s26,_b31s27,_b31s28,_b31s29",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100",
+   "SEED_N=10",
+   "SEED_T=0.9",
+   "SEED_K=150"
+  ]
+ },
+ {
+  "out": "k3_SEEDK_b31_0",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s00,_b31s01,_b31s02,_b31s03,_b31s04,_b31s05,_b31s06,_b31s07,_b31s08,_b31s09",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100",
+   "SEED_N=10",
+   "SEED_K=150"
+  ]
+ },
+ {
+  "out": "k3_SEEDK_b31_1",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s10,_b31s11,_b31s12,_b31s13,_b31s14,_b31s15,_b31s16,_b31s17,_b31s18,_b31s19",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100",
+   "SEED_N=10",
+   "SEED_K=150"
+  ]
+ },
+ {
+  "out": "k3_SEEDK_b31_2",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.2,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b31s20,_b31s21,_b31s22,_b31s23,_b31s24,_b31s25,_b31s26,_b31s27,_b31s28,_b31s29",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=100",
+   "SEED_N=10",
+   "SEED_K=150"
+  ]
+ }
+]

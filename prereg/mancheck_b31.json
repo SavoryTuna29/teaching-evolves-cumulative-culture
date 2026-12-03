@@ -1,0 +1,402 @@
+{
+ "runs": {
+  "BASE": [
+   "k3_BASE_b31_?/_b31s*"
+  ],
+  "SD10": [
+   "k3_SD10_b31_?/_b31s*"
+  ],
+  "SD025": [
+   "k3_SD025_b31_?/_b31s*"
+  ],
+  "SEEDT": [
+   "k3_SEEDT_b31_?/_b31s*"
+  ],
+  "SEEDTK": [
+   "k3_SEEDTK_b31_?/_b31s*"
+  ],
+  "SEEDK": [
+   "k3_SEEDK_b31_?/_b31s*"
+  ]
+ },
+ "fields": [
+  {
+   "arms": [
+    "BASE"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "BASE"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "BASE"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "BASE"
+   ],
+   "key": "N",
+   "value": 100
+  },
+  {
+   "arms": [
+    "BASE"
+   ],
+   "key": "SD_T",
+   "value": 0.05
+  },
+  {
+   "arms": [
+    "BASE"
+   ],
+   "key": "SEED_N",
+   "value": 0
+  },
+  {
+   "arms": [
+    "BASE"
+   ],
+   "key": "SEED_T",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "BASE"
+   ],
+   "key": "SEED_K",
+   "value": 0
+  },
+  {
+   "arms": [
+    "SD10"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "SD10"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "SD10"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "SD10"
+   ],
+   "key": "N",
+   "value": 100
+  },
+  {
+   "arms": [
+    "SD10"
+   ],
+   "key": "SD_T",
+   "value": 0.1
+  },
+  {
+   "arms": [
+    "SD10"
+   ],
+   "key": "SEED_N",
+   "value": 0
+  },
+  {
+   "arms": [
+    "SD10"
+   ],
+   "key": "SEED_T",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "SD10"
+   ],
+   "key": "SEED_K",
+   "value": 0
+  },
+  {
+   "arms": [
+    "SD025"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "SD025"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "SD025"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "SD025"
+   ],
+   "key": "N",
+   "value": 100
+  },
+  {
+   "arms": [
+    "SD025"
+   ],
+   "key": "SD_T",
+   "value": 0.025
+  },
+  {
+   "arms": [
+    "SD025"
+   ],
+   "key": "SEED_N",
+   "value": 0
+  },
+  {
+   "arms": [
+    "SD025"
+   ],
+   "key": "SEED_T",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "SD025"
+   ],
+   "key": "SEED_K",
+   "value": 0
+  },
+  {
+   "arms": [
+    "SEEDT"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "SEEDT"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "SEEDT"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "SEEDT"
+   ],
+   "key": "N",
+   "value": 100
+  },
+  {
+   "arms": [
+    "SEEDT"
+   ],
+   "key": "SD_T",
+   "value": 0.05
+  },
+  {
+   "arms": [
+    "SEEDT"
+   ],
+   "key": "SEED_N",
+   "value": 10
+  },
+  {
+   "arms": [
+    "SEEDT"
+   ],
+   "key": "SEED_T",
+   "value": 0.9
+  },
+  {
+   "arms": [
+    "SEEDT"
+   ],
+   "key": "SEED_K",
+   "value": 0
+  },
+  {
+   "arms": [
+    "SEEDTK"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "SEEDTK"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "SEEDTK"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "SEEDTK"
+   ],
+   "key": "N",
+   "value": 100
+  },
+  {
+   "arms": [
+    "SEEDTK"
+   ],
+   "key": "SD_T",
+   "value": 0.05
+  },
+  {
+   "arms": [
+    "SEEDTK"
+   ],
+   "key": "SEED_N",
+   "value": 10
+  },
+  {
+   "arms": [
+    "SEEDTK"
+   ],
+   "key": "SEED_T",
+   "value": 0.9
+  },
+  {
+   "arms": [
+    "SEEDTK"
+   ],
+   "key": "SEED_K",
+   "value": 150
+  },
+  {
+   "arms": [
+    "SEEDK"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "SEEDK"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "SEEDK"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "SEEDK"
+   ],
+   "key": "N",
+   "value": 100
+  },
+  {
+   "arms": [
+    "SEEDK"
+   ],
+   "key": "SD_T",
+   "value": 0.05
+  },
+  {
+   "arms": [
+    "SEEDK"
+   ],
+   "key": "SEED_N",
+   "value": 10
+  },
+  {
+   "arms": [
+    "SEEDK"
+   ],
+   "key": "SEED_T",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "SEEDK"
+   ],
+   "key": "SEED_K",
+   "value": 150
+  }
+ ],
+ "differ": [
+  [
+   "BASE",
+   "SD10"
+  ],
+  [
+   "BASE",
+   "SD025"
+  ],
+  [
+   "BASE",
+   "SEEDT"
+  ],
+  [
+   "BASE",
+   "SEEDTK"
+  ],
+  [
+   "BASE",
+   "SEEDK"
+  ]
+ ],
+ "arm_tokens": {
+  "BASE": [
+   "k3_BASE_"
+  ],
+  "SD10": [
+   "k3_SD10_"
+  ],
+  "SD025": [
+   "k3_SD025_"
+  ],
+  "SEEDT": [
+   "k3_SEEDT_"
+  ],
+  "SEEDTK": [
+   "k3_SEEDTK_"
+  ],
+  "SEEDK": [
+   "k3_SEEDK_"
+  ]
+ }
+}

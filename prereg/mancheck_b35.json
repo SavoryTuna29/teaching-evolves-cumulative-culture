@@ -1,0 +1,242 @@
+{
+ "runs": {
+  "G025": [
+   "k3_G025_b35_?/_b35s*"
+  ],
+  "G051": [
+   "k3_G051_b35_?/_b35s*"
+  ],
+  "J05": [
+   "k3_J05_b35_?/_b35s*"
+  ],
+  "J0125": [
+   "k3_J0125_b35_?/_b35s*"
+  ]
+ },
+ "fields": [
+  {
+   "arms": [
+    "G025"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "G025"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "G025"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "G025"
+   ],
+   "key": "N",
+   "value": 100
+  },
+  {
+   "arms": [
+    "G025"
+   ],
+   "key": "SD_T",
+   "value": 0.025
+  },
+  {
+   "arms": [
+    "G025"
+   ],
+   "key": "JUMP_P",
+   "value": 0.0
+  },
+  {
+   "arms": [
+    "G025"
+   ],
+   "key": "JUMP_SD",
+   "value": 0.0
+  },
+  {
+   "arms": [
+    "G051"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "G051"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "G051"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "G051"
+   ],
+   "key": "N",
+   "value": 100
+  },
+  {
+   "arms": [
+    "G051"
+   ],
+   "key": "SD_T",
+   "value": 0.0509
+  },
+  {
+   "arms": [
+    "G051"
+   ],
+   "key": "JUMP_P",
+   "value": 0.0
+  },
+  {
+   "arms": [
+    "G051"
+   ],
+   "key": "JUMP_SD",
+   "value": 0.0
+  },
+  {
+   "arms": [
+    "J05"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "J05"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "J05"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "J05"
+   ],
+   "key": "N",
+   "value": 100
+  },
+  {
+   "arms": [
+    "J05"
+   ],
+   "key": "SD_T",
+   "value": 0.025
+  },
+  {
+   "arms": [
+    "J05"
+   ],
+   "key": "JUMP_P",
+   "value": 0.05
+  },
+  {
+   "arms": [
+    "J05"
+   ],
+   "key": "JUMP_SD",
+   "value": 0.2
+  },
+  {
+   "arms": [
+    "J0125"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "J0125"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "J0125"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "J0125"
+   ],
+   "key": "N",
+   "value": 100
+  },
+  {
+   "arms": [
+    "J0125"
+   ],
+   "key": "SD_T",
+   "value": 0.025
+  },
+  {
+   "arms": [
+    "J0125"
+   ],
+   "key": "JUMP_P",
+   "value": 0.0125
+  },
+  {
+   "arms": [
+    "J0125"
+   ],
+   "key": "JUMP_SD",
+   "value": 0.4
+  }
+ ],
+ "differ": [
+  [
+   "G051",
+   "J05"
+  ],
+  [
+   "G025",
+   "J05"
+  ],
+  [
+   "J05",
+   "J0125"
+  ]
+ ],
+ "arm_tokens": {
+  "G025": [
+   "k3_G025_"
+  ],
+  "G051": [
+   "k3_G051_"
+  ],
+  "J05": [
+   "k3_J05_"
+  ],
+  "J0125": [
+   "k3_J0125_"
+  ]
+ }
+}

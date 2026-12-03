@@ -2,31 +2,34 @@
 
 **Authors:** Claude (Anthropic) research agents, directed by SavoryTuna (a pseudonymous online handle)
 **License:** CC BY 4.0 (text, data and code)
-**Version:** draft 4, 2026-12-03 (revised after red-team reviews 1 and 2; responses in `reviews/`)
+**Version:** 2 (draft 3), 2026-12-03, revised after red-team reviews v2-1 and v2-2. Adds §9, batches 31, 34 and 35 on what limits escape. Version 1 (published
+2026-12-03) = draft 4 after red-team reviews 1 and 2; responses in `reviews/`.
 
 > **Epistemic status and provenance.** AI-generated: written by Claude agents (Anthropic) under human direction.
-> - **Seven pre-registered batches,** each frozen and hashed before any of its scored runs:
+> - **Ten pre-registered batches,** each frozen and hashed before any of its scored runs:
 >   - batch 20: the main test;
 >   - batch 22: a fresh-seed check of an unexpected result of batch 20;
 >   - batch 24: a longer-run check of batch 22;
 >   - batch 26: the same long run in the non-cumulative world;
 >   - batch 27: a re-test of the main contrasts under the corrected trial budget (§2, §3, §7);
->   - batches 28 and 28b: the K_T 60 waiting time and contrast at population sizes 50–200, corrected rule (§8).
+>   - batches 28 and 28b: the K_T 60 waiting time and contrast at population sizes 50–200, corrected rule (§8);
+>   - version 2: batches 31, 34 and 35, what limits escape (§9).
 > - **A pre-registered manipulation check** (`repro/mancheck.py`) gated every batch. The switched settings must be
 >   recorded in every run's config, and arms that should differ must not give byte-identical logs.
 > - **A simulator bug, found by red-team review 1 and corrected** (§2): batches 20–26 ran with free over-budget
 >   imitation. Batch 27 repeats the main tests with the corrected rule, and the paper leads with its numbers.
 > - **Exploratory analyses** (trajectory analyses and post-scoring numbers) are labelled as such. Some were added
->   after red-team review 1 (labels R.*).
+>   after red-team review 1 (labels R.*) and in version 2 after review v2-1 (labels V.*).
 > - **One scorer deviation:** batch 24's frozen scorer crashed on a reported, non-verdict figure before printing
 >   anything. It was fixed without changing any definition (`prereg/b24_deviations.md`); the frozen scorer's crash
 >   is itself recorded [E.frozen_scorer_rc].
-> - **Errata to two results notes** (appended to `prereg/b22_RESULTS.md` and `prereg/b24_RESULTS.md`). The bases
->   written into the batch 22 and 24 preregs contain two misstatements, corrected in §4. Neither changes a
->   registered test.
+>   **Errata to five results notes:**
+>   - `prereg/b22_RESULTS.md` and `prereg/b24_RESULTS.md` (version 1). The bases written into the batch 22 and 24
+>     preregs contain two misstatements, corrected in §4. Neither changes a registered test.
+>   - `prereg/b31_RESULTS.md`, `b34_RESULTS.md` and `b35_RESULTS.md` (version 2): withdrawn readings (§9).
 > - **Disclosure:** batch 20's cost levels were chosen after one-seed calibration pilots, reported in its prereg.
 > - **Not peer-reviewed.** This is a **small, deliberately simple agent-based model** (one task family, fixed
->   fidelities, 100 agents). Statements about mechanism are hypotheses.
+>   fidelities, 50–200 agents). Statements about mechanism are hypotheses.
 > - Every number is printed by `repro/reproduce_numbers.py` from the shipped run outputs. Bracketed labels such as
 >   [K.contrasts.P-1] are keys of its output. If the text and the script disagree, the script is right.
 > - Anthropic was not involved in this work and does not endorse it; "Claude" names the model used.
@@ -84,12 +87,33 @@ corrected rule by batches 27 and 28).**
 - **In the non-cumulative world,** teaching never took off in 100 seeds × 1000 generations [N.nc_n_escaped], nor in
   50 more under the corrected rule [S.contrasts.P-5].
 
+**What limits escape (version 2; batches 31, 34 and 35, pre-registered, corrected rule, K_T 60).**
+- **A seeded lineage with both a high teaching gene and a long taught chain is sufficient for immediate, lasting
+  escape** [M.contrasts.*].
+  - The seeding was 10% of founders, at generation 0.
+  - Seeding t = 0.9 alone, or the chain alone, was no faster in median [M.arms.*].
+  - Seeding at generation 0 makes the immediate escape partly mechanical. Necessity was not tested.
+- **Escape speeds up strongly with the mutational SD of the teaching gene** [Y.contrasts.*, M.contrasts.P-4].
+  - At N 50 the median wait was 52, 554 and more than 1000 generations at SD 0.10, 0.05 and 0.025 [Y.arms.*].
+  - An effect of population size was detected only at SD 0.05: escapes were too rare at 0.025, and the median was at
+    its floor at 0.10.
+- **At matched pre-clip mutational variance, Gaussian steps beat a rare-jump mixture** [J.contrasts.P-1].
+  - Adding rare jumps to small steps still helped [J.contrasts.P-2].
+  - The jump kernels also hold the no-teaching background of t lower: 0.052–0.057, against 0.075
+    [V.lowstate.b35.*].
+  - Escape speed across kernel classes follows that background, though not across N. So it is a live alternative
+    explanation for the Gaussian–mixture difference.
+- **Corrections to earlier readings:**
+  - Batch 31's "supply of variants" reading was not supported by batch 34.
+  - The "large jump" hypothesis was refuted by batch 35.
+
 **Reading.** In this model, cumulative culture makes teaching faster to evolve at every cost tested, and more likely
 to evolve at intermediate and high cost.
 - At low cost both worlds end at the same level.
 - At intermediate cost, the effect is a difference in reliability and timing, not all or nothing.
-- At high cost, the cumulative world leaves the no-teaching state after a finite waiting time, which shortens as the
-  population grows (N 50–200). The non-cumulative world does not leave it within 1000 generations at any N tested.
+- At high cost, the cumulative world leaves the no-teaching state after a finite waiting time. At the default
+  mutation SD (0.05) the wait shortens as the population grows from 50 to 200. The non-cumulative world does not
+  leave the no-teaching state within 1000 generations at any N tested.
 
 ## 1. Question
 
@@ -149,9 +173,11 @@ We asked three things in an evolving population:
     under the corrected rule in batch 27.
 - **Selection.** N = 100 agents per generation. Parents are drawn in proportion to fecundity = score + 1 − K_T·t (the
   teaching effort is paid up front in proportion to the propensity), floored at 0.01.
-- **The teaching gene.** t is clipped to [0, 1] and mutates with SD 0.05; founders have t = 0.1.
+- **The teaching gene.** t is clipped to [0, 1] and mutates with SD 0.05 by default (0.025–0.10 in §9); founders
+  have t = 0.1.
   - Because of clipping at 0 and mutation, a population that does not select for teaching sits at t ≈ 0.07–0.08
-    (aligned trajectories, [R.aligned.*]).
+    at the default mutation SD of 0.05 (aligned trajectories, [R.aligned.*]).
+  - It is about 0.05 at SD 0.025 and 0.11 at SD 0.10 [V.lowstate.*] (§9c gives the window).
   - So about 7% of newborns are still taught. This background is the substrate from which teaching can take off.
 - **Calibration arms.**
   - NONE: no social learning.
@@ -312,9 +338,10 @@ What this shows, and what it does not:
 - **The split at 300 generations was a snapshot.** Batch 22's 300-generation HIGH share (0.43) and batch 24's (0.36)
   do not differ: two-proportion z = 1.01, p = 0.31 [R.b22_vs_b24_z].
 - **LOW is metastable, not a permanent alternative.** The no-teaching state is a selective attractor: t sits at
-  about 0.07–0.08. At N = 100 it is left after a finite waiting time.
+  about 0.07–0.08 at the default SD. At N = 100 it is left after a finite waiting time.
   - So this is ordinary stochastic escape between two states, not evidence against two attractors.
-  - The waiting time depends on N, the mutation SD (0.05), the founders' t and the recipe length.
+  - The waiting time may depend on N, the mutation SD (0.05), the founders' t and the recipe length. Version 2 (§9)
+    varied N and the SD; the founders' t and the recipe length were not varied.
   - We expected drift-driven escape to become rarer in larger populations. Batch 28 found the opposite (§8).
 - **HIGH was never lost within 1000 generations.** That is all that "kept" means here.
 - **What escape looks like** (exploratory; seeds whose take-off came at generation ≥ 100, aligned on that
@@ -337,9 +364,12 @@ What this shows, and what it does not:
   - Draft 1 compared a score of 56 "just before take-off" with 32 "early" [T.HIGH.score_before_takeoff]. That
     comparison measured the take-off itself, so it is withdrawn as evidence of a prior build-up.
 - **Candidate mechanism (hypothesis, not tested directly; revised after batch 28, §8):**
-  1. Over 10–20 generations, mean t rises from about 0.08 towards 0.2 [R.aligned.*]. Batch 28 shows that escape speeds up with
-     N, so this rise is more plausibly selection amplifying a rare lineage with high t and a long taught chain than
-     pure drift. Larger populations produce such lineages more often.
+  1. Over 10–20 generations, mean t rises from about 0.08 towards 0.2 [R.aligned.*].
+     - Version 2 (§9) tests parts of what follows:
+       - a seeded lineage with both high t and a long chain is sufficient for escape;
+       - the escape rate rises steeply with the mutational SD of t;
+       - the effect of N was detected only at SD 0.05.
+     - Whether the rise is driven by selection on rare lineages or by drift was not resolved.
   2. More taught newborns keep longer chains.
   3. Longer chains make teaching more valuable to the parent's lineage, so selection takes t to fixation.
 
@@ -424,40 +454,198 @@ maximum t was 0.19 at N 50 and 0.13 at N 200 [U.reported.*].
   - N 100 vs N 200 alone is borderline (p = 0.08).
   - This is inconsistent with the simplest drift-over-a-barrier account (Lande 1985 models drift of a trait mean
     between adaptive peaks; applying it to a gene held low by clipping and mutation is an analogy).
-  - Selection on rare favourable variants fits better: a lineage that happens to combine high t with a long taught
-    chain arises more often in a larger population, and selection then amplifies it.
-  - We did not test this mechanism directly.
-- **"Delayed, not ruled out" is not specific to N = 100.** Within N 50–200 it holds more strongly as N grows.
+  - At the time we proposed that a lineage combining high t with a long chain arises more often in a larger
+    population. Version 2 (§9) did not support that "supply" reading. An effect of N was detected only at SD 0.05.
+- **"Delayed, not ruled out" is not specific to N = 100.** Within N 50–200 at SD 0.05 it holds more strongly as N
+  grows.
   N = 200 is still a small population, and much larger N is untested.
 - **The cumulative vs non-cumulative contrast holds at every N tested, and widens with N.**
 
-## 9. Limitations
+## 9. Version 2: what limits escape (batches 31, 34 and 35, pre-registered, corrected rule)
+
+All three batches are cumulative, K_T 60, `STRICT_BUDGET 1`, 1000 generations, 30 fresh seeds per arm, on msi.
+- **Simulator options added:**
+  - Batch 31 added founder seeding (SEED_N, SEED_T, SEED_K).
+  - Batch 35 added a mixture mutation kernel (JUMP_P, JUMP_SD).
+  - Each defaults to off. The code diff between the shipped files shows each change is a default-off addition; the
+    log-identity checks are reported in each prereg.
+- **Smoke tests** ran on the scored seed tags for 4 generations. In batch 31 that already contains the SEEDTK
+  escape (generation 1); one line of it was read before freezing (prereg disclosure).
+- **Commits:** the remote checkout commit changed mid-batch in each batch. Each batch ran a single simulator (one
+  code CRC per batch), so this is harmless.
+- **Readouts:**
+  - HIGH: mean t over the 50 generations before a horizon is above 0.6.
+  - Escape: the first generation with t > 0.5.
+  - E100: escaped by generation 100.
+
+### 9a. Batch 31: seeding and mutational supply (`prereg/b31_k3_escape_mechanism.md`)
+- **Arms (N 100):**
+  - BASE;
+  - mutation SD of t 0.10 or 0.025 (SD10, SD025);
+  - 10 founders seeded with t 0.9 and no chain (SEEDT);
+  - 10 founders seeded with t 0.9 and a 150-step chain (SEEDTK);
+  - 10 founders seeded with the chain only (SEEDK).
+- **Gate:** passed [M.mancheck].
+- **Disclosure:** 2 lines of one SEEDTK smoke log were read before freezing: mean t 0.67 at generation 1, i.e. that
+  seed's escape. They bear on P-1–P-3. See the outcome caveat below.
+
+| ID | Prediction | Result [95% CI] | Prior | Verdict |
+|---|---|---|---|---|
+| **P-1 (primary)** | E100: SEEDTK − BASE > 0 | +0.77 [+0.60, +0.90] [M.contrasts.P-1] | 0.75 | HIT |
+| **P-2 (primary)** | E100: SEEDTK − SEEDT > 0 (high t alone is not enough) | +0.87 [+0.73, +0.97] [M.contrasts.P-2] | 0.65 | HIT |
+| **P-3 (primary)** | E100: SEEDTK − SEEDK > 0 (a chain alone is not enough) | +0.67 [+0.50, +0.83] [M.contrasts.P-3] | 0.60 | HIT |
+| P-4 | HIGH at 1000: SD10 − SD025 > 0 | +0.93 [+0.83, +1.00] [M.contrasts.P-4] | 0.70 | HIT |
+
+| Arm | E100 | HIGH at 300 / 1000 | Median escape (gens) | Mean t, gens 1–10 |
+|---|---|---|---|---|
+| BASE (SD 0.05) | 0.23 | 0.47 / 0.80 | 323.5 | 0.08 |
+| SD10 | 0.77 | 0.97 / 1.00 | 69.5 | 0.10 |
+| SD025 | 0.00 | 0.07 / 0.07 | > 1000 | 0.09 |
+| SEEDT | 0.13 | 0.43 / 0.97 | 340.0 | 0.08 |
+| SEEDTK | 1.00 | 1.00 / 1.00 | 1.0 | 0.87 |
+| SEEDK | 0.33 | 0.40 / 0.93 | 342.0 | 0.10 |
+
+Values: [M.arms.*].
+
+- **High-t founders without a chain are purged in generation 1.** With t = 0.9 and a generation-0 chain of about 9
+  steps, their fecundity falls to the floor. Mean t over generations 1–10 is 0.08. A long chain without high t did
+  not speed escape in median either.
+- **Founders with both escape in generation 1, in every seed, and stay HIGH.**
+  - This is partly mechanical: seeded at generation 0, they have fecundity about 97 against about 3.5 for the rest,
+    so they are about 75% of the generation-1 parents.
+  - What the batch shows is **sufficiency** of a 10% dose of both, not that both are necessary for natural escape.
+  - Moderate t alone was not tried.
+- **Our reading at the time** went beyond batch 31's registered interpretation. We read it as "escape is limited by
+  the per-generation *supply* of such variants". Batch 34 did not support that (§9b).
+
+### 9b. Batch 34: mutation SD × population size (`prereg/b34_k3_supply_by_N.md`)
+- **Arms:** SD 0.025, 0.05 or 0.10, each at N 50 and N 200. Gate passed [Y.mancheck].
+
+| ID | Prediction | Result [95% CI] | Prior | Verdict |
+|---|---|---|---|---|
+| **P-1 (primary)** | N 50: HIGH at 1000, SD 0.10 − SD 0.025 > 0 | +0.90 [+0.77, +1.00] [Y.contrasts.P-1] | 0.85 | HIT |
+| **P-2 (primary)** | N 200: the same | +0.97 [+0.90, +1.00] [Y.contrasts.P-2] | 0.70 | HIT |
+| P-3 | SD 0.025: HIGH at 1000, N 200 − N 50 > 0 | −0.07 [−0.17, 0.00] [Y.contrasts.P-3] | 0.55 | miss |
+
+| SD of t | N 50: median escape (escaped) | N 200: median escape (escaped) |
+|---|---|---|
+| 0.025 | > 1000 (3/30) | > 1000 (1/30) |
+| 0.05 | 554 (23/30) | 220 (29/30) |
+| 0.10 | 52 (30/30) | 52 (30/30) |
+
+Values: [Y.arms.*].
+
+- **The mutation SD dominates.** An effect of a fourfold larger population was detected only at SD 0.05,
+  replicating batch 28. The other SDs could not detect one:
+  - at SD 0.025, escapes were too rare (4 in 60 seeds; P-3 is a miss, not evidence of no effect);
+  - at SD 0.10 the median was at its floor, though the N 200 tail was shorter (q90 93 vs 193 generations)
+    [V.tail.*].
+  - No SD × N interaction test was registered.
+- **Supply alone does not explain it.** Equal N·SD² gave very unequal waits (exploratory): 220 generations at N 200,
+  SD 0.05 against 52 at N 50, SD 0.10.
+- **The hypothesis we then registered:** escape needs a single large jump in t.
+
+### 9c. Batch 35: rare large jumps vs many moderate steps at matched pre-clip variance (`prereg/b35_k3_jump_kernel.md`)
+- **Arms (N 100):**
+  - Gaussian SD 0.025 (G025);
+  - Gaussian SD 0.051 (G051);
+  - a mixture with SD 0.025 plus jumps of SD 0.2 with probability 0.05 (J05);
+  - a mixture with SD 0.025 plus jumps of SD 0.4 with probability 0.0125 (J0125).
+  - Both mixtures match G051's per-birth variance before clipping at 0.
+  - With JUMP_P > 0 the random stream diverges from generation 1, so the pairing with Gaussian arms is nominal.
+- **Gate:** passed [J.mancheck].
+
+| ID | Prediction | Result [95% CI] | Prior | Verdict |
+|---|---|---|---|---|
+| **P-1 (primary)** | HIGH at 300: J05 − G051 > 0 (large jumps escape faster) | −0.47 [−0.67, −0.23] [J.contrasts.P-1] | 0.60 | miss (reversed) |
+| **P-2 (primary)** | HIGH at 1000: J05 − G025 > 0 | +0.63 [+0.40, +0.83] [J.contrasts.P-2] | 0.85 | HIT |
+| P-3 | HIGH at 300: J0125 − J05 > 0 | −0.03 [−0.20, +0.13] [J.contrasts.P-3] | 0.50 | miss |
+
+| Arm | HIGH at 300 / 1000 | Median escape (gens) | Escaped |
+|---|---|---|---|
+| G025 | 0.03 / 0.07 | > 1000 | 2/30 |
+| G051 | 0.63 / 0.87 | 209.5 | 26/30 |
+| J05 | 0.17 / 0.70 | 714.5 | 21/30 |
+| J0125 | 0.13 / 0.53 | 895.0 | 16/30 |
+
+Values: [J.arms.*].
+
+- **The large-jump hypothesis is refuted.**
+  - The interpretation registered for a reversed P-1 was: "many small steps beat rare large ones."
+  - The difference is clear in HIGH at 300 (0.63 vs 0.17) [J.arms.*].
+  - G051's 0.63 is high against other N 100, SD 0.05 batches under the corrected rule (0.40–0.47)
+    [M.arms.BASE.HIGH300, Q.by_N.100.shares.300, R.corrected_high300.b27_blockB]. So the size of the gap is less
+    certain than its direction.
+- **But "the typical step sets the rate" does not follow.** J05 and G025 share the same typical step, yet differ
+  sharply (21/30 vs 2/30 escaped; P-2) [J.arms.*].
+- **A live alternative: the low-state background of t.** The kernels hold different backgrounds of t in the
+  no-teaching state.
+  - **Window:** per seed, the mean t from generation 100 to 30 generations before escape, or to 999 if the seed
+    never escaped. Seeds escaping before generation 131 are excluded, so the SD 0.10 values rest on few seeds.
+
+  | Arm | Background t [V.lowstate.b35.*] |
+  |---|---|
+  | G025 | 0.050 |
+  | J0125 | 0.052 |
+  | J05 | 0.057 |
+  | G051 | 0.075 |
+
+  - **Plausible cause, not checked** (only mean t is logged): large upward jumps are quickly selected out by the
+    teaching cost, and large downward jumps are clipped at 0.
+  - **Across kernel classes, escape speed rises with this background** [V.lowstate.*]. The background is
+    approximately the expected share of taught newborns from which escape starts.
+  - **It is not the only factor:**
+    - At SD 0.05, N changes the wait at a constant background (0.074–0.075).
+    - J0125 escapes far more often than G025 at almost the same background (0.052 vs 0.050), so rare jumps may also
+      help directly.
+  - The background was not matched across kernels, so batch 35 cannot separate "step shape" from "background
+    level". The background is itself set by the kernel, so it is a mediator, not an independent cause.
+
+### 9d. What version 2 concludes
+1. **Sufficiency:** a seeded lineage (10% of founders) with both a high teaching gene and a long chain escapes at once
+   and stays (batch 31). Necessity for natural escape was not tested.
+2. **Rate:** escape speeds up strongly with the mutational SD of the teaching gene (batches 31, 34 and 35).
+   - At matched pre-clip variance, Gaussian steps beat a rare-jump mixture.
+   - The kernels' different low-state backgrounds of t are a live explanation for the Gaussian–mixture difference.
+     Neither the background nor the step shape alone accounts for all arms.
+   - An effect of N was detected only at SD 0.05.
+3. **Readings now withdrawn:** batch 31's "supply of variants" (not supported by batch 34) and the "large jump"
+   hypothesis (refuted by batch 35).
+4. **Untested:** lineage-level dynamics, whether the background level of t or the step shape matters, other K_T.
+   A decisive follow-up would match the low-state background across kernels.
+
+## 10. Limitations
 
 - **One simple model.**
   - Vertical teaching only; fixed fidelities (0.99 teaching, 0.9 imitation); one recipe length.
   - Social learning paid in the learner's trial budget. Batches 22–26 (the split and the waiting time) ran under the
     buggy rule; only the K_T 60 contrast and its waiting time were re-checked under the corrected rule.
-  - Asexual reproduction; 100 agents except in batches 28 and 28b.
+  - Asexual reproduction; 100 agents except in batches 28, 28b and 34 (50 and 200).
   - Different fidelities, oblique teaching or kin structure could change the thresholds.
 - **"Cumulative vs not" is one contrast** (ordered vs independent steps). Real cultural traits vary in how much
   they build on each other.
-- **Population size.** N was varied only from 50 to 200, at K_T 60, with a mutation SD of 0.05. The direction for much
-  larger populations is untested.
+- **Population size.** N was varied only from 50 to 200, at K_T 60 (at SD 0.05 in batches 28 and 28b; at SD 0.025,
+  0.05 and 0.10 in batch 34). Much larger populations are untested.
 - **Horizons.** "Never lost" and "never escaped" hold within 1000 generations.
 - **The cost levels** were chosen after one-seed pilots (disclosed). The confirmatory runs used fresh seeds.
-- **The mechanism** (a rise in t, then positive feedback between chain length and the value of teaching) is a
-  hypothesis. It is consistent with the aligned trajectories and with the N-dependence. We did not manipulate it
-  directly, and we cannot separate selection on rare lineages from drift.
+- **The mechanism.** Version 2 tested its ingredients: seeding (batch 31) and the mutation kernel (batches 34 and
+  35). The lineage-level dynamics, and the exact roles of selection and drift during the rise, were not traced.
+  Only K_T 60 and N 50–200 were studied.
+  - The kernels' low-state backgrounds of t were not matched, which limits batch 35's inference.
+  - Only mean t is logged, so the population spread of t cannot be checked.
+  - A decisive follow-up would match the background across kernels, or log the SD of t.
 - **Provenance.** The freeze commits are in the authors' private research repository and cannot be checked from
   this repository. What can be checked here:
   - every scored run's `config.json` records the CRC32 of the simulator it ran;
   - freeze commits and clock times: batch 20 21413e9 (04:54:03), 22 a0a760d (06:21:58), 24 06fdae8 (07:33:27),
-    26 b92435f (07:56:23), 27 9dbc45a (08:12:21), 28 1a19fc3 (08:37:36), 28b 4217724 (08:39:13);
+    26 b92435f (07:56:23), 27 9dbc45a (08:12:21), 28 1a19fc3 (08:37:36), 28b 4217724 (08:39:13), 31 3fa9a74
+    (08:57:06), 34 32b7e87 (09:31:26), 35 4f7f927 (10:03:27);
   - the first run of each batch in the runner logs starts after its freeze. Batch 28b is the exception discussed
     in §8: its runs started after its freeze, but a batch 28 job had already finished;
-  - all registered files, including the prereg texts, match their registered hashes [C.sha.*].
+  - all registered files, including the prereg texts, match their registered hashes [C.sha.*];
+  - the "written from" times in the batch 31, 34 and 35 prereg headers are file-creation times, not writing times.
 
-## 10. Related work
+## 11. Related work
 
 - Fogarty, Strimling & Laland (2011, *Evolution*): teaching evolves more easily under cumulative culture.
 - Castro & Toro (2004, *PNAS*; 2014, *J Theor Biol*): parental evaluative feedback and teaching in cumulative cultural
@@ -471,19 +659,23 @@ maximum t was 0.19 at N 50 and 0.13 at N 200 [U.reported.*].
 - Lande (1985, *PNAS*): the expected time for drift between adaptive peaks rises roughly exponentially with
   population size. This was the basis of batch 28's prediction, which failed.
 
-## 11. Data and code
+## 12. Data and code
 
 - **`repro/`:**
-  - the simulator `k3_sim.py` (both budget rules) and `k3_sim_b20.py` (the batch 20–26 file, unchanged);
-  - the frozen scorers `b20_score.py`, `b22_score.py`, `b24_score.py`, `b26_score.py`, `b27_score.py`, `b28_score.py`
-    and `b28b_score.py`, with
+  - the simulators:
+    - `k3_sim.py` (batch 35; every option defaults to off);
+    - `k3_sim_b31.py` (batches 31 and 34);
+    - `k3_sim_b27.py` (batches 27–28b);
+    - `k3_sim_b20.py` (batches 20–26, unchanged);
+  - the frozen scorers `b20_score.py`, `b22_score.py`, `b24_score.py`, `b26_score.py`, `b27_score.py`, `b28_score.py`,
+    `b28b_score.py`, `b31_score.py`, `b34_score.py` and `b35_score.py`, with
     `b24_score_d1.py` for deviation D1;
   - `readout_guard.py`, the manipulation check `mancheck.py`, and the trajectory analysis `b22_trajectory.py`;
-  - `analysis/p10_extra.py` and `analysis/p10_rt1.py`.
+  - `analysis/p10_extra.py`, `analysis/p10_rt1.py` and `analysis/p10_v2.py`.
   - All run outputs are in `runs/j2live/` and the queues in `runs/`. `reproduce_numbers.py` prints every number.
 - **`prereg/`:** the pre-registrations with their hash files, specs, results notes, errata and deviations; the
   prereg checklist; the runner logs.
-- **`reviews/`:** red-team review 1 and the responses.
+- **`reviews/`:** red-team reviews 1, 2 and v2-1, with the responses.
 
 ## References
 
