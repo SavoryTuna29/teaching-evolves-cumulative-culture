@@ -1,0 +1,584 @@
+{
+ "runs": {
+  "NONE": [
+   "k3_NONE_b27_?/_b27s*"
+  ],
+  "IMIT": [
+   "k3_IMIT_b27_?/_b27s*"
+  ],
+  "TFIX": [
+   "k3_TFIX_b27_?/_b27s*"
+  ],
+  "IMIT_NC": [
+   "k3_IMIT_NC_b27_?/_b27s*"
+  ],
+  "TEVO_K5": [
+   "k3_TEVO_K5_b27_?/_b27s*"
+  ],
+  "TEVO_NC_K5": [
+   "k3_TEVO_NC_K5_b27_?/_b27s*"
+  ],
+  "TEVO_K20": [
+   "k3_TEVO_K20_b27_?/_b27s*"
+  ],
+  "TEVO_NC_K20": [
+   "k3_TEVO_NC_K20_b27_?/_b27s*"
+  ],
+  "TEVO_K60": [
+   "k3_TEVO_K60_b27_?/_b27s*"
+  ],
+  "TEVO_NC_K60": [
+   "k3_TEVO_NC_K60_b27_?/_b27s*"
+  ],
+  "TEVO_K60_E": [
+   "k3_TEVO_K60_b27e_?/_b27e*"
+  ],
+  "TEVO_NC_K60_E": [
+   "k3_TEVO_NC_K60_b27e_?/_b27e*"
+  ]
+ },
+ "fields": [
+  {
+   "arms": [
+    "NONE"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "NONE"
+   ],
+   "key": "IMIT",
+   "value": 0
+  },
+  {
+   "arms": [
+    "NONE"
+   ],
+   "key": "TEACH",
+   "value": 0
+  },
+  {
+   "arms": [
+    "NONE"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "NONE"
+   ],
+   "key": "K_T",
+   "value": 0.2
+  },
+  {
+   "arms": [
+    "NONE"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "IMIT"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "IMIT"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "IMIT"
+   ],
+   "key": "TEACH",
+   "value": 0
+  },
+  {
+   "arms": [
+    "IMIT"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "IMIT"
+   ],
+   "key": "K_T",
+   "value": 0.2
+  },
+  {
+   "arms": [
+    "IMIT"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TFIX"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TFIX"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TFIX"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TFIX"
+   ],
+   "key": "T_FIXED",
+   "value": 1.0
+  },
+  {
+   "arms": [
+    "TFIX"
+   ],
+   "key": "K_T",
+   "value": 0.2
+  },
+  {
+   "arms": [
+    "TFIX"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "IMIT_NC"
+   ],
+   "key": "CUM",
+   "value": 0
+  },
+  {
+   "arms": [
+    "IMIT_NC"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "IMIT_NC"
+   ],
+   "key": "TEACH",
+   "value": 0
+  },
+  {
+   "arms": [
+    "IMIT_NC"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "IMIT_NC"
+   ],
+   "key": "K_T",
+   "value": 0.2
+  },
+  {
+   "arms": [
+    "IMIT_NC"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K5"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K5"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K5"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K5"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "TEVO_K5"
+   ],
+   "key": "K_T",
+   "value": 5.0
+  },
+  {
+   "arms": [
+    "TEVO_K5"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_NC_K5"
+   ],
+   "key": "CUM",
+   "value": 0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K5"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_NC_K5"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_NC_K5"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K5"
+   ],
+   "key": "K_T",
+   "value": 5.0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K5"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K20"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K20"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K20"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K20"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "TEVO_K20"
+   ],
+   "key": "K_T",
+   "value": 20.0
+  },
+  {
+   "arms": [
+    "TEVO_K20"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_NC_K20"
+   ],
+   "key": "CUM",
+   "value": 0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K20"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_NC_K20"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_NC_K20"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K20"
+   ],
+   "key": "K_T",
+   "value": 20.0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K20"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K60"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K60"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K60"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K60"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "TEVO_K60"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "TEVO_K60"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60"
+   ],
+   "key": "CUM",
+   "value": 0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K60_E"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K60_E"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K60_E"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K60_E"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "TEVO_K60_E"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "TEVO_K60_E"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60_E"
+   ],
+   "key": "CUM",
+   "value": 0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60_E"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60_E"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60_E"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60_E"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60_E"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  }
+ ],
+ "differ": [
+  [
+   "TEVO_K5",
+   "TEVO_NC_K5"
+  ],
+  [
+   "TEVO_K20",
+   "TEVO_NC_K20"
+  ],
+  [
+   "TEVO_K60",
+   "TEVO_NC_K60"
+  ],
+  [
+   "IMIT",
+   "TFIX"
+  ],
+  [
+   "IMIT",
+   "IMIT_NC"
+  ],
+  [
+   "NONE",
+   "IMIT"
+  ],
+  [
+   "TEVO_K60_E",
+   "TEVO_NC_K60_E"
+  ]
+ ],
+ "arm_tokens": {
+  "TEVO_K60_E": [
+   "TEVO_K60"
+  ],
+  "TEVO_NC_K60_E": [
+   "TEVO_NC_K60"
+  ]
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "runs": {
+  "TEVO_NC_K60": [
+   "k3_TEVO_NC_K60_b26_?/_b26s*"
+  ]
+ },
+ "fields": [
+  {
+   "arms": [
+    "TEVO_NC_K60"
+   ],
+   "key": "CUM",
+   "value": 0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  }
+ ],
+ "differ": []
+}

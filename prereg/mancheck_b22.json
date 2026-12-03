@@ -1,0 +1,186 @@
+{
+ "runs": {
+  "TEVO_K45": [
+   "k3_TEVO_K45_b22_?/_b22s*"
+  ],
+  "TEVO_K60": [
+   "k3_TEVO_K60_b22_?/_b22s*"
+  ],
+  "TEVO_K75": [
+   "k3_TEVO_K75_b22_?/_b22s*"
+  ],
+  "TEVO_NC_K60": [
+   "k3_TEVO_NC_K60_b22_?/_b22s*"
+  ]
+ },
+ "fields": [
+  {
+   "arms": [
+    "TEVO_K45"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K45"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K45"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K45"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "TEVO_K45"
+   ],
+   "key": "K_T",
+   "value": 45.0
+  },
+  {
+   "arms": [
+    "TEVO_K60"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K60"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K60"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K60"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "TEVO_K60"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "TEVO_K75"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K75"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K75"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_K75"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "TEVO_K75"
+   ],
+   "key": "K_T",
+   "value": 75.0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60"
+   ],
+   "key": "CUM",
+   "value": 0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "TEVO_NC_K60"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  }
+ ],
+ "differ": [
+  [
+   "TEVO_K60",
+   "TEVO_NC_K60"
+  ],
+  [
+   "TEVO_K45",
+   "TEVO_K60"
+  ],
+  [
+   "TEVO_K60",
+   "TEVO_K75"
+  ]
+ ],
+ "arm_tokens": {
+  "TEVO_K45": [
+   "k3_TEVO_K45_b22"
+  ],
+  "TEVO_K60": [
+   "k3_TEVO_K60_b22"
+  ],
+  "TEVO_K75": [
+   "k3_TEVO_K75_b22"
+  ],
+  "TEVO_NC_K60": [
+   "k3_TEVO_NC_K60_b22"
+  ]
+ }
+}

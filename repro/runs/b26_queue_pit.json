@@ -1,0 +1,192 @@
+[
+{
+"out": "k3_TEVO_NC_K60_b26_0",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"TEVO_NC",
+"--tags",
+"_b26s000,_b26s001,_b26s002,_b26s003,_b26s004,_b26s005,_b26s006,_b26s007,_b26s008,_b26s009",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_NC_K60_b26_1",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"TEVO_NC",
+"--tags",
+"_b26s010,_b26s011,_b26s012,_b26s013,_b26s014,_b26s015,_b26s016,_b26s017,_b26s018,_b26s019",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_NC_K60_b26_2",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"TEVO_NC",
+"--tags",
+"_b26s020,_b26s021,_b26s022,_b26s023,_b26s024,_b26s025,_b26s026,_b26s027,_b26s028,_b26s029",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_NC_K60_b26_3",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"TEVO_NC",
+"--tags",
+"_b26s030,_b26s031,_b26s032,_b26s033,_b26s034,_b26s035,_b26s036,_b26s037,_b26s038,_b26s039",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_NC_K60_b26_4",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"TEVO_NC",
+"--tags",
+"_b26s040,_b26s041,_b26s042,_b26s043,_b26s044,_b26s045,_b26s046,_b26s047,_b26s048,_b26s049",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_NC_K60_b26_5",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"TEVO_NC",
+"--tags",
+"_b26s050,_b26s051,_b26s052,_b26s053,_b26s054,_b26s055,_b26s056,_b26s057,_b26s058,_b26s059",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_NC_K60_b26_6",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"TEVO_NC",
+"--tags",
+"_b26s060,_b26s061,_b26s062,_b26s063,_b26s064,_b26s065,_b26s066,_b26s067,_b26s068,_b26s069",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_NC_K60_b26_7",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"TEVO_NC",
+"--tags",
+"_b26s070,_b26s071,_b26s072,_b26s073,_b26s074,_b26s075,_b26s076,_b26s077,_b26s078,_b26s079",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_NC_K60_b26_8",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"TEVO_NC",
+"--tags",
+"_b26s080,_b26s081,_b26s082,_b26s083,_b26s084,_b26s085,_b26s086,_b26s087,_b26s088,_b26s089",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_NC_K60_b26_9",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"pit"
+],
+"args": [
+"--arm",
+"TEVO_NC",
+"--tags",
+"_b26s090,_b26s091,_b26s092,_b26s093,_b26s094,_b26s095,_b26s096,_b26s097,_b26s098,_b26s099",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+}
+]

@@ -1,0 +1,170 @@
+{
+ "aligned": {
+  "b22": {
+   "n": 33,
+   "off-100": {
+    "t": 0.08,
+    "score": 34.4
+   },
+   "off-50": {
+    "t": 0.072,
+    "score": 35.2
+   },
+   "off-20": {
+    "t": 0.08,
+    "score": 35.6
+   },
+   "off-10": {
+    "t": 0.124,
+    "score": 37.2
+   },
+   "off-5": {
+    "t": 0.21,
+    "score": 44.4
+   },
+   "off-1": {
+    "t": 0.461,
+    "score": 74.2
+   },
+   "never_crossed": {
+    "n": 52,
+    "score_0_20": 32.3,
+    "score_100_149": 35.3,
+    "score_250_299": 35.4
+   }
+  },
+  "b24": {
+   "n": 81,
+   "off-100": {
+    "t": 0.072,
+    "score": 35.5
+   },
+   "off-50": {
+    "t": 0.074,
+    "score": 35.4
+   },
+   "off-20": {
+    "t": 0.085,
+    "score": 35.8
+   },
+   "off-10": {
+    "t": 0.129,
+    "score": 37.1
+   },
+   "off-5": {
+    "t": 0.225,
+    "score": 46.5
+   },
+   "off-1": {
+    "t": 0.453,
+    "score": 73.1
+   },
+   "never_crossed": {
+    "n": 10,
+    "score_0_20": 32.3,
+    "score_100_149": 35.4,
+    "score_250_299": 35.3
+   }
+  }
+ },
+ "crossers": {
+  "b22": {
+   "n_crossed": 48,
+   "n_dipped_below_0p5": 1,
+   "min_post_cross_t": 0.48,
+   "late_takeoff_gens_not_high_at_300": [
+    279,
+    280,
+    290,
+    291,
+    298
+   ]
+  },
+  "b24": {
+   "n_crossed": 90,
+   "n_dipped_below_0p5": 0,
+   "min_post_cross_t": 0.501,
+   "late_takeoff_gens_not_high_at_300": [
+    284
+   ]
+  }
+ },
+ "b20.K60.bands": {
+  "LOW": 15,
+  "MID": 0,
+  "HIGH": 5
+ },
+ "b20.K60.diff_sign": {
+  "pos": 10,
+  "n": 20,
+  "median": -0.002
+ },
+ "b20.K20_nc": {
+  "min": 0.118,
+  "max": 0.822,
+  "n_gt_0p3": 6,
+  "n_gt_0p6": 2,
+  "n": 20,
+  "mean_200_249": 0.248,
+  "mean_250_299": 0.276
+ },
+ "b22.high_tlate": {
+  "min": 0.679,
+  "max": 0.914,
+  "n": 43
+ },
+ "b24.hazard": [
+  0.09,
+  0.15,
+  0.18,
+  0.27,
+  0.17,
+  0.24,
+  0.21,
+  0.22,
+  0.33,
+  0.17
+ ],
+ "b22_vs_b24_z": {
+  "b22": 0.43,
+  "b24": 0.36,
+  "z": 1.01,
+  "p_two_sided": 0.311
+ },
+ "b27.K60_bands": {
+  "LOW": 6,
+  "MID": 1,
+  "HIGH": 13,
+  "crossed": 14,
+  "n": 20
+ },
+ "corrected_high300": {
+  "b27_blockB": 0.4,
+  "n": 50
+ },
+ "corrected_N100_median": {
+  "median": 399.5,
+  "n": 80
+ },
+ "b26.max_t": 0.15,
+ "b27.nc_K20": {
+  "min": 0.11,
+  "max": 0.915,
+  "n_gt_0p6": 12,
+  "n_lt_0p3": 7,
+  "n": 20,
+  "median_paired_diff": 0.007,
+  "mean_200_249": 0.564,
+  "mean_250_299": 0.621
+ },
+ "b27.cum_K60_escape": {
+  "n_crossed": 42,
+  "n": 50,
+  "median": 448.5
+ },
+ "b27_K60_binom_p": 0.021,
+ "b28_fisher": {
+  "N50_vs_N200": 0.01,
+  "N100_vs_N200": 0.08
+ }
+}

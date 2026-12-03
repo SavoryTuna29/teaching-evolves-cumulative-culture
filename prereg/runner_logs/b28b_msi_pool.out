@@ -1,0 +1,8 @@
+08:45:23 remote pool start: 2 jobs 
+08:45:25 checkout sync msi 9a0c60f9 want 9a0c60f9 OK
+08:45:25 start k3_TEVO_NC_K60_N200_b28b_0 cpu on msi (free 11.1 GB) commit 9a0c60f9  threads=1
+08:46:58 checkout sync msi b3af8719 want b3af8719 OK
+08:46:58 start k3_TEVO_NC_K60_N200_b28b_1 cpu on msi (free 11.1 GB) commit b3af8719  threads=1
+08:51:14 done k3_TEVO_NC_K60_N200_b28b_0 on msi 5.8 min
+08:52:21 done k3_TEVO_NC_K60_N200_b28b_1 on msi 5.4 min
+08:52:31 ACCOUNT submitted 2 | completed 2 {'msi': 2} | failed 0 | missing 0

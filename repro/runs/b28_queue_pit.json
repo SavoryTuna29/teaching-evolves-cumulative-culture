@@ -1,0 +1,107 @@
+[
+ {
+  "out": "k3_TEVO_K60_N200_b28_0",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "pit"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b28s00,_b28s01,_b28s02,_b28s03,_b28s04,_b28s05,_b28s06,_b28s07,_b28s08,_b28s09",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=200"
+  ]
+ },
+ {
+  "out": "k3_TEVO_K60_N200_b28_1",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "pit"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b28s10,_b28s11,_b28s12,_b28s13,_b28s14,_b28s15,_b28s16,_b28s17,_b28s18,_b28s19",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=200"
+  ]
+ },
+ {
+  "out": "k3_TEVO_K60_N50_b28_0",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "pit"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b28s00,_b28s01,_b28s02,_b28s03,_b28s04,_b28s05,_b28s06,_b28s07,_b28s08,_b28s09",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=50"
+  ]
+ },
+ {
+  "out": "k3_TEVO_K60_N50_b28_1",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "pit"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b28s10,_b28s11,_b28s12,_b28s13,_b28s14,_b28s15,_b28s16,_b28s17,_b28s18,_b28s19",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=50"
+  ]
+ },
+ {
+  "out": "k3_TEVO_K60_N50_b28_2",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "pit"
+  ],
+  "args": [
+   "--arm",
+   "TEVO",
+   "--tags",
+   "_b28s20,_b28s21,_b28s22,_b28s23,_b28s24,_b28s25,_b28s26,_b28s27,_b28s28,_b28s29",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=50"
+  ]
+ }
+]

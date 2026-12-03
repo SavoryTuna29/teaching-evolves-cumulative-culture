@@ -1,0 +1,183 @@
+{
+ "runs": {
+  "N50": [
+   "k3_TEVO_K60_N50_b28_?/_b28s*"
+  ],
+  "N100": [
+   "k3_TEVO_K60_N100_b28_?/_b28s*"
+  ],
+  "N200": [
+   "k3_TEVO_K60_N200_b28_?/_b28s*"
+  ]
+ },
+ "fields": [
+  {
+   "arms": [
+    "N50"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "N50"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "N50"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "N50"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "N50"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "N50"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "N50"
+   ],
+   "key": "N",
+   "value": 50
+  },
+  {
+   "arms": [
+    "N100"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "N100"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "N100"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "N100"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "N100"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "N100"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "N100"
+   ],
+   "key": "N",
+   "value": 100
+  },
+  {
+   "arms": [
+    "N200"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "N200"
+   ],
+   "key": "CUM",
+   "value": 1
+  },
+  {
+   "arms": [
+    "N200"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "N200"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "N200"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "N200"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "N200"
+   ],
+   "key": "N",
+   "value": 200
+  }
+ ],
+ "differ": [
+  [
+   "N50",
+   "N100"
+  ],
+  [
+   "N100",
+   "N200"
+  ]
+ ],
+ "arm_tokens": {
+  "N50": [
+   "N50"
+  ],
+  "N100": [
+   "N100"
+  ],
+  "N200": [
+   "N200"
+  ]
+ }
+}

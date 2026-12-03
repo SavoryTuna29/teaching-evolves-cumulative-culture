@@ -1,0 +1,86 @@
+05:17:14 remote pool start: 40 jobs 
+05:17:16 checkout sync msi ad152f61 want ad152f61 OK
+05:17:16 start k3_NONE_b20_0 cpu on msi (free 11.0 GB) commit ad152f61  threads=1
+05:18:10 done k3_NONE_b20_0 on msi 0.9 min
+05:18:51 start k3_NONE_b20_1 cpu on msi (free 11.0 GB) commit ad152f61  threads=1
+05:19:45 done k3_NONE_b20_1 on msi 0.9 min
+05:20:26 start k3_NONE_b20_2 cpu on msi (free 11.0 GB) commit ad152f61  threads=1
+05:21:20 done k3_NONE_b20_2 on msi 0.9 min
+05:22:01 start k3_NONE_b20_3 cpu on msi (free 11.0 GB) commit ad152f61  threads=1
+05:22:55 done k3_NONE_b20_3 on msi 0.9 min
+05:23:37 checkout sync msi f43081d8 want f43081d8 OK
+05:23:37 start k3_IMIT_b20_0 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:24:11 done k3_IMIT_b20_0 on msi 0.6 min
+05:25:12 start k3_IMIT_b20_1 cpu on msi (free 10.9 GB) commit f43081d8  threads=1
+05:25:46 done k3_IMIT_b20_1 on msi 0.6 min
+05:26:47 start k3_IMIT_b20_2 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:27:21 done k3_IMIT_b20_2 on msi 0.6 min
+05:28:22 start k3_IMIT_b20_3 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:28:56 done k3_IMIT_b20_3 on msi 0.6 min
+05:29:56 start k3_TFIX_b20_0 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:30:30 done k3_TFIX_b20_0 on msi 0.6 min
+05:31:31 start k3_TFIX_b20_1 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:32:05 done k3_TFIX_b20_1 on msi 0.6 min
+05:33:06 start k3_TFIX_b20_2 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:33:40 done k3_TFIX_b20_2 on msi 0.6 min
+05:34:41 start k3_TFIX_b20_3 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:35:14 done k3_TFIX_b20_3 on msi 0.6 min
+05:36:15 start k3_IMIT_NC_b20_0 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:36:49 done k3_IMIT_NC_b20_0 on msi 0.6 min
+05:37:50 start k3_IMIT_NC_b20_1 cpu on msi (free 10.9 GB) commit f43081d8  threads=1
+05:38:24 done k3_IMIT_NC_b20_1 on msi 0.6 min
+05:39:25 start k3_IMIT_NC_b20_2 cpu on msi (free 10.9 GB) commit f43081d8  threads=1
+05:39:59 done k3_IMIT_NC_b20_2 on msi 0.6 min
+05:41:00 start k3_IMIT_NC_b20_3 cpu on msi (free 10.9 GB) commit f43081d8  threads=1
+05:41:34 done k3_IMIT_NC_b20_3 on msi 0.6 min
+05:42:34 start k3_TEVO_K5_b20_0 cpu on msi (free 10.9 GB) commit f43081d8  threads=1
+05:43:08 done k3_TEVO_K5_b20_0 on msi 0.6 min
+05:44:09 start k3_TEVO_K5_b20_1 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:44:43 done k3_TEVO_K5_b20_1 on msi 0.6 min
+05:45:44 start k3_TEVO_K5_b20_2 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:46:18 done k3_TEVO_K5_b20_2 on msi 0.6 min
+05:47:19 start k3_TEVO_K5_b20_3 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:47:53 done k3_TEVO_K5_b20_3 on msi 0.6 min
+05:48:53 start k3_TEVO_NC_K5_b20_0 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:49:27 done k3_TEVO_NC_K5_b20_0 on msi 0.6 min
+05:50:28 start k3_TEVO_NC_K5_b20_1 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:51:02 done k3_TEVO_NC_K5_b20_1 on msi 0.6 min
+05:52:03 start k3_TEVO_NC_K5_b20_2 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:52:37 done k3_TEVO_NC_K5_b20_2 on msi 0.6 min
+05:53:37 start k3_TEVO_NC_K5_b20_3 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:54:11 done k3_TEVO_NC_K5_b20_3 on msi 0.6 min
+05:55:12 start k3_TEVO_K20_b20_0 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:55:46 done k3_TEVO_K20_b20_0 on msi 0.6 min
+05:56:47 start k3_TEVO_K20_b20_1 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:57:21 done k3_TEVO_K20_b20_1 on msi 0.6 min
+05:58:22 start k3_TEVO_K20_b20_2 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+05:58:56 done k3_TEVO_K20_b20_2 on msi 0.6 min
+05:59:56 start k3_TEVO_K20_b20_3 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+06:00:30 done k3_TEVO_K20_b20_3 on msi 0.6 min
+06:01:31 start k3_TEVO_NC_K20_b20_0 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+06:02:05 done k3_TEVO_NC_K20_b20_0 on msi 0.6 min
+06:03:06 start k3_TEVO_NC_K20_b20_1 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+06:03:40 done k3_TEVO_NC_K20_b20_1 on msi 0.6 min
+06:04:40 start k3_TEVO_NC_K20_b20_2 cpu on msi (free 11.0 GB) commit f43081d8  threads=1
+06:05:15 done k3_TEVO_NC_K20_b20_2 on msi 0.6 min
+06:06:17 checkout sync msi f505ff56 want f505ff56 OK
+06:06:17 start k3_TEVO_NC_K20_b20_3 cpu on msi (free 11.0 GB) commit f505ff56  threads=1
+06:06:51 done k3_TEVO_NC_K20_b20_3 on msi 0.6 min
+06:07:52 start k3_TEVO_K60_b20_0 cpu on msi (free 11.0 GB) commit f505ff56  threads=1
+06:08:26 done k3_TEVO_K60_b20_0 on msi 0.6 min
+06:09:27 start k3_TEVO_K60_b20_1 cpu on msi (free 11.0 GB) commit f505ff56  threads=1
+06:10:01 done k3_TEVO_K60_b20_1 on msi 0.6 min
+06:11:02 start k3_TEVO_K60_b20_2 cpu on msi (free 11.0 GB) commit f505ff56  threads=1
+06:11:36 done k3_TEVO_K60_b20_2 on msi 0.6 min
+06:12:36 start k3_TEVO_K60_b20_3 cpu on msi (free 11.0 GB) commit f505ff56  threads=1
+06:13:10 done k3_TEVO_K60_b20_3 on msi 0.6 min
+06:14:11 start k3_TEVO_NC_K60_b20_0 cpu on msi (free 11.0 GB) commit f505ff56  threads=1
+06:14:45 done k3_TEVO_NC_K60_b20_0 on msi 0.6 min
+06:15:48 checkout sync msi 645289eb want 645289eb OK
+06:15:48 start k3_TEVO_NC_K60_b20_1 cpu on msi (free 11.0 GB) commit 645289eb  threads=1
+06:16:22 done k3_TEVO_NC_K60_b20_1 on msi 0.6 min
+06:17:22 start k3_TEVO_NC_K60_b20_2 cpu on msi (free 11.0 GB) commit 645289eb  threads=1
+06:17:56 done k3_TEVO_NC_K60_b20_2 on msi 0.6 min
+06:18:57 start k3_TEVO_NC_K60_b20_3 cpu on msi (free 11.0 GB) commit 645289eb  threads=1
+06:19:31 done k3_TEVO_NC_K60_b20_3 on msi 0.6 min
+06:19:41 ACCOUNT submitted 40 | completed 40 {'msi': 40} | failed 0 | missing 0

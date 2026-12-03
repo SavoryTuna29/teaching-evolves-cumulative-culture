@@ -1,0 +1,101 @@
+08:12:33 start k3_NONE_b27_0 (cap 3, floor 6144 MB, pid 554565)
+08:12:47 start k3_NONE_b27_1 (cap 3, floor 6144 MB, pid 554653)
+08:13:01 start k3_NONE_b27_2 (cap 3, floor 6144 MB, pid 554714)
+08:13:12 done k3_NONE_b27_0 rc 0
+08:13:15 start k3_NONE_b27_3 (cap 3, floor 6144 MB, pid 554780)
+08:13:26 done k3_NONE_b27_1 rc 0
+08:13:30 start k3_IMIT_b27_0 (cap 3, floor 6144 MB, pid 554844)
+08:13:40 done k3_NONE_b27_2 rc 0
+08:13:44 start k3_IMIT_b27_1 (cap 3, floor 6144 MB, pid 554913)
+08:13:55 done k3_IMIT_b27_0 rc 0
+08:13:55 done k3_NONE_b27_3 rc 0
+08:13:59 start k3_IMIT_b27_2 (cap 3, floor 6144 MB, pid 554979)
+08:14:09 done k3_IMIT_b27_1 rc 0
+08:14:13 start k3_IMIT_b27_3 (cap 3, floor 6144 MB, pid 555062)
+08:14:23 done k3_IMIT_b27_2 rc 0
+08:14:27 start k3_TFIX_b27_0 (cap 3, floor 6144 MB, pid 555124)
+08:14:37 done k3_IMIT_b27_3 rc 0
+08:14:41 start k3_TFIX_b27_1 (cap 3, floor 6144 MB, pid 555187)
+08:14:51 done k3_TFIX_b27_0 rc 0
+08:14:55 start k3_TFIX_b27_2 (cap 3, floor 6144 MB, pid 555254)
+08:15:05 done k3_TFIX_b27_1 rc 0
+08:15:09 start k3_TFIX_b27_3 (cap 3, floor 6144 MB, pid 555310)
+08:15:20 done k3_TFIX_b27_2 rc 0
+08:15:55 start k3_IMIT_NC_b27_0 (cap 3, floor 6144 MB, pid 555442)
+08:16:05 done k3_TFIX_b27_3 rc 0
+08:16:09 start k3_IMIT_NC_b27_1 (cap 3, floor 6144 MB, pid 555524)
+08:16:20 done k3_IMIT_NC_b27_0 rc 0
+08:16:23 start k3_IMIT_NC_b27_2 (cap 3, floor 6144 MB, pid 555595)
+08:16:34 done k3_IMIT_NC_b27_1 rc 0
+08:17:09 start k3_IMIT_NC_b27_3 (cap 3, floor 6144 MB, pid 555688)
+08:17:19 done k3_IMIT_NC_b27_2 rc 0
+08:17:23 start k3_TEVO_K5_b27_0 (cap 3, floor 6144 MB, pid 555760)
+08:17:34 done k3_IMIT_NC_b27_3 rc 0
+08:17:37 start k3_TEVO_K5_b27_1 (cap 3, floor 6144 MB, pid 555832)
+08:17:48 done k3_TEVO_K5_b27_0 rc 0
+08:17:52 start k3_TEVO_K5_b27_2 (cap 3, floor 6144 MB, pid 555906)
+08:18:02 done k3_TEVO_K5_b27_2 rc 0
+08:18:02 done k3_TEVO_K5_b27_1 rc 0
+08:18:06 start k3_TEVO_K5_b27_3 (cap 3, floor 6144 MB, pid 555962)
+08:18:20 start k3_TEVO_NC_K5_b27_0 (cap 3, floor 6144 MB, pid 556029)
+08:18:30 done k3_TEVO_K5_b27_3 rc 0
+08:19:06 start k3_TEVO_NC_K5_b27_1 (cap 3, floor 6144 MB, pid 556133)
+08:19:16 done k3_TEVO_NC_K5_b27_0 rc 0
+08:19:20 start k3_TEVO_NC_K5_b27_2 (cap 3, floor 6144 MB, pid 556202)
+08:19:30 done k3_TEVO_NC_K5_b27_1 rc 0
+08:19:34 start k3_TEVO_NC_K5_b27_3 (cap 3, floor 6144 MB, pid 556255)
+08:19:44 done k3_TEVO_NC_K5_b27_2 rc 0
+08:20:20 start k3_TEVO_K20_b27_0 (cap 3, floor 6144 MB, pid 556398)
+08:20:30 done k3_TEVO_NC_K5_b27_3 rc 0
+08:20:30 done k3_TEVO_K20_b27_0 rc 0
+08:20:34 start k3_TEVO_K20_b27_1 (cap 3, floor 6144 MB, pid 556463)
+08:20:44 done k3_TEVO_K20_b27_1 rc 0
+08:20:48 start k3_TEVO_K20_b27_2 (cap 3, floor 6144 MB, pid 556526)
+08:20:59 done k3_TEVO_K20_b27_2 rc 0
+08:21:02 start k3_TEVO_K20_b27_3 (cap 3, floor 6144 MB, pid 556595)
+08:21:13 done k3_TEVO_K20_b27_3 rc 0
+08:21:17 start k3_TEVO_NC_K20_b27_0 (cap 3, floor 6144 MB, pid 556651)
+08:21:31 start k3_TEVO_NC_K20_b27_1 (cap 3, floor 6144 MB, pid 556724)
+08:21:41 done k3_TEVO_NC_K20_b27_0 rc 0
+08:22:48 start k3_TEVO_NC_K20_b27_2 (cap 3, floor 6144 MB, pid 556895)
+08:22:58 done k3_TEVO_NC_K20_b27_1 rc 0
+08:23:34 start k3_TEVO_NC_K20_b27_3 (cap 3, floor 6144 MB, pid 557085)
+08:23:44 done k3_TEVO_NC_K20_b27_2 rc 0
+08:24:20 start k3_TEVO_K60_b27_0 (cap 3, floor 6144 MB, pid 557199)
+08:24:30 done k3_TEVO_NC_K20_b27_3 rc 0
+08:24:34 start k3_TEVO_K60_b27_1 (cap 3, floor 6144 MB, pid 557277)
+08:24:45 done k3_TEVO_K60_b27_0 rc 0
+08:24:48 start k3_TEVO_K60_b27_2 (cap 3, floor 6144 MB, pid 557335)
+08:24:59 done k3_TEVO_K60_b27_1 rc 0
+08:25:03 start k3_TEVO_K60_b27_3 (cap 3, floor 6144 MB, pid 557417)
+08:25:13 done k3_TEVO_K60_b27_2 rc 0
+08:25:17 start k3_TEVO_NC_K60_b27_0 (cap 3, floor 6144 MB, pid 557474)
+08:25:27 done k3_TEVO_K60_b27_3 rc 0
+08:25:31 start k3_TEVO_NC_K60_b27_1 (cap 3, floor 6144 MB, pid 557547)
+08:25:41 done k3_TEVO_NC_K60_b27_0 rc 0
+08:25:45 start k3_TEVO_NC_K60_b27_2 (cap 3, floor 6144 MB, pid 557606)
+08:25:56 done k3_TEVO_NC_K60_b27_1 rc 0
+08:26:00 start k3_TEVO_NC_K60_b27_3 (cap 3, floor 6144 MB, pid 557690)
+08:26:10 done k3_TEVO_NC_K60_b27_2 rc 0
+08:26:14 start k3_TEVO_K60_b27e_0 (cap 3, floor 6144 MB, pid 557746)
+08:26:24 done k3_TEVO_NC_K60_b27_3 rc 0
+08:26:28 start k3_TEVO_K60_b27e_1 (cap 3, floor 6144 MB, pid 557826)
+08:26:42 start k3_TEVO_K60_b27e_2 (cap 3, floor 6144 MB, pid 557888)
+08:27:56 done k3_TEVO_K60_b27e_0 rc 0
+08:28:00 start k3_TEVO_K60_b27e_3 (cap 3, floor 6144 MB, pid 558055)
+08:28:10 done k3_TEVO_K60_b27e_1 rc 0
+08:28:14 start k3_TEVO_K60_b27e_4 (cap 3, floor 6144 MB, pid 558112)
+08:28:24 done k3_TEVO_K60_b27e_2 rc 0
+08:28:28 start k3_TEVO_NC_K60_b27e_0 (cap 3, floor 6144 MB, pid 558166)
+08:29:42 done k3_TEVO_K60_b27e_4 rc 0
+08:29:42 done k3_TEVO_K60_b27e_3 rc 0
+08:29:46 start k3_TEVO_NC_K60_b27e_1 (cap 3, floor 6144 MB, pid 558355)
+08:30:00 start k3_TEVO_NC_K60_b27e_2 (cap 3, floor 6144 MB, pid 558411)
+08:30:11 done k3_TEVO_NC_K60_b27e_0 rc 0
+08:30:15 start k3_TEVO_NC_K60_b27e_3 (cap 3, floor 6144 MB, pid 558478)
+08:31:29 done k3_TEVO_NC_K60_b27e_1 rc 0
+08:31:33 start k3_TEVO_NC_K60_b27e_4 (cap 3, floor 6144 MB, pid 558649)
+08:31:43 done k3_TEVO_NC_K60_b27e_2 rc 0
+08:31:45 done k3_TEVO_NC_K60_b27e_3 rc 0
+08:32:55 done k3_TEVO_NC_K60_b27e_4 rc 0
+08:32:55 queue runs/b27_queue_pit.json finished

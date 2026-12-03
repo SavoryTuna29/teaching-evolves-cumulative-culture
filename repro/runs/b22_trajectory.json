@@ -1,0 +1,927 @@
+{
+ "per_seed": {
+  "_b22s000": {
+   "mode": "HIGH",
+   "takeoff": 161,
+   "t_early": 0.06782428571428573,
+   "score_early": 31.919523809523806,
+   "t_max_early": 0.1,
+   "score_before": 48.267999999999994,
+   "score_late": 188.6808
+  },
+  "_b22s001": {
+   "mode": "HIGH",
+   "takeoff": 56,
+   "t_early": 0.08327476190476191,
+   "score_early": 32.490952380952386,
+   "t_max_early": 0.10458,
+   "score_before": 69.022,
+   "score_late": 186.36759999999995
+  },
+  "_b22s002": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.06933904761904762,
+   "score_early": 32.72142857142857,
+   "t_max_early": 0.1,
+   "score_before": null,
+   "score_late": 35.4298
+  },
+  "_b22s003": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.08520714285714286,
+   "score_early": 32.37095238095238,
+   "t_max_early": 0.10234,
+   "score_before": null,
+   "score_late": 35.2526
+  },
+  "_b22s004": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07820857142857143,
+   "score_early": 32.23761904761905,
+   "t_max_early": 0.1,
+   "score_before": null,
+   "score_late": 35.22279999999999
+  },
+  "_b22s005": {
+   "mode": "HIGH",
+   "takeoff": 69,
+   "t_early": 0.06985095238095239,
+   "score_early": 32.43714285714286,
+   "t_max_early": 0.1,
+   "score_before": 56.488,
+   "score_late": 190.8224
+  },
+  "_b22s006": {
+   "mode": "HIGH",
+   "takeoff": 54,
+   "t_early": 0.08924285714285714,
+   "score_early": 32.29190476190476,
+   "t_max_early": 0.10796,
+   "score_before": 48.89,
+   "score_late": 193.6432
+  },
+  "_b22s007": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07842809523809524,
+   "score_early": 31.942857142857147,
+   "t_max_early": 0.1,
+   "score_before": null,
+   "score_late": 35.17060000000001
+  },
+  "_b22s008": {
+   "mode": "HIGH",
+   "takeoff": 249,
+   "t_early": 0.07444095238095237,
+   "score_early": 32.453809523809525,
+   "t_max_early": 0.1,
+   "score_before": 44.966,
+   "score_late": 174.52200000000005
+  },
+  "_b22s009": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.08427142857142858,
+   "score_early": 32.09285714285714,
+   "t_max_early": 0.11805,
+   "score_before": null,
+   "score_late": 35.3548
+  },
+  "_b22s010": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07455428571428571,
+   "score_early": 32.406190476190474,
+   "t_max_early": 0.1,
+   "score_before": null,
+   "score_late": 35.273599999999995
+  },
+  "_b22s011": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.08760809523809525,
+   "score_early": 32.42333333333334,
+   "t_max_early": 0.11331,
+   "score_before": null,
+   "score_late": 35.284200000000006
+  },
+  "_b22s012": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.0820742857142857,
+   "score_early": 32.424761904761915,
+   "t_max_early": 0.10875,
+   "score_before": null,
+   "score_late": 35.472
+  },
+  "_b22s013": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07344428571428571,
+   "score_early": 32.34809523809524,
+   "t_max_early": 0.1,
+   "score_before": null,
+   "score_late": 35.203
+  },
+  "_b22s014": {
+   "mode": "HIGH",
+   "takeoff": 225,
+   "t_early": 0.07917809523809526,
+   "score_early": 32.039523809523814,
+   "t_max_early": 0.1,
+   "score_before": 47.31,
+   "score_late": 189.18479999999997
+  },
+  "_b22s015": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07920952380952383,
+   "score_early": 32.55476190476191,
+   "t_max_early": 0.1,
+   "score_before": null,
+   "score_late": 35.391799999999996
+  },
+  "_b22s016": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.08330571428571429,
+   "score_early": 32.12714285714286,
+   "t_max_early": 0.10141,
+   "score_before": null,
+   "score_late": 35.482800000000005
+  },
+  "_b22s017": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.0804047619047619,
+   "score_early": 32.31952380952381,
+   "t_max_early": 0.10316,
+   "score_before": null,
+   "score_late": 35.388400000000004
+  },
+  "_b22s018": {
+   "mode": "HIGH",
+   "takeoff": 215,
+   "t_early": 0.07512857142857143,
+   "score_early": 32.39142857142858,
+   "t_max_early": 0.1,
+   "score_before": 60.903999999999996,
+   "score_late": 191.41699999999997
+  },
+  "_b22s019": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07749809523809524,
+   "score_early": 32.25619047619048,
+   "t_max_early": 0.10315,
+   "score_before": null,
+   "score_late": 35.3214
+  },
+  "_b22s020": {
+   "mode": "HIGH",
+   "takeoff": 79,
+   "t_early": 0.07403904761904763,
+   "score_early": 32.54333333333333,
+   "t_max_early": 0.11009,
+   "score_before": 72.588,
+   "score_late": 187.0792
+  },
+  "_b22s021": {
+   "mode": "HIGH",
+   "takeoff": 82,
+   "t_early": 0.07981857142857142,
+   "score_early": 32.62714285714286,
+   "t_max_early": 0.1,
+   "score_before": 48.34,
+   "score_late": 186.65520000000004
+  },
+  "_b22s022": {
+   "mode": "LOW",
+   "takeoff": 291,
+   "t_early": 0.0772347619047619,
+   "score_early": 32.318571428571424,
+   "t_max_early": 0.10198,
+   "score_before": 57.84400000000001,
+   "score_late": 49.2576
+  },
+  "_b22s023": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07733476190476192,
+   "score_early": 32.3095238095238,
+   "t_max_early": 0.1,
+   "score_before": null,
+   "score_late": 35.3318
+  },
+  "_b22s024": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.0751552380952381,
+   "score_early": 32.3552380952381,
+   "t_max_early": 0.1,
+   "score_before": null,
+   "score_late": 35.3964
+  },
+  "_b22s025": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.0819647619047619,
+   "score_early": 32.31809523809524,
+   "t_max_early": 0.10299,
+   "score_before": null,
+   "score_late": 35.5094
+  },
+  "_b22s026": {
+   "mode": "HIGH",
+   "takeoff": 44,
+   "t_early": 0.07268619047619047,
+   "score_early": 32.42333333333333,
+   "t_max_early": 0.1,
+   "score_before": 54.226,
+   "score_late": 189.0268
+  },
+  "_b22s027": {
+   "mode": "HIGH",
+   "takeoff": 37,
+   "t_early": 0.07880619047619049,
+   "score_early": 32.51047619047619,
+   "t_max_early": 0.10775,
+   "score_before": 46.218,
+   "score_late": 187.75780000000003
+  },
+  "_b22s028": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.0828647619047619,
+   "score_early": 32.31904761904762,
+   "t_max_early": 0.1,
+   "score_before": null,
+   "score_late": 35.290800000000004
+  },
+  "_b22s029": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.0751595238095238,
+   "score_early": 32.00476190476191,
+   "t_max_early": 0.10741,
+   "score_before": null,
+   "score_late": 35.291199999999996
+  },
+  "_b22s030": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.08446952380952381,
+   "score_early": 32.44619047619047,
+   "t_max_early": 0.10759,
+   "score_before": null,
+   "score_late": 35.1902
+  },
+  "_b22s031": {
+   "mode": "HIGH",
+   "takeoff": 186,
+   "t_early": 0.07690428571428572,
+   "score_early": 32.34238095238096,
+   "t_max_early": 0.10405,
+   "score_before": 48.874,
+   "score_late": 187.65279999999998
+  },
+  "_b22s032": {
+   "mode": "HIGH",
+   "takeoff": 93,
+   "t_early": 0.07517857142857144,
+   "score_early": 32.311904761904756,
+   "t_max_early": 0.11209,
+   "score_before": 49.3,
+   "score_late": 189.34040000000002
+  },
+  "_b22s033": {
+   "mode": "HIGH",
+   "takeoff": 110,
+   "t_early": 0.0819547619047619,
+   "score_early": 32.28380952380952,
+   "t_max_early": 0.10014,
+   "score_before": 68.13,
+   "score_late": 187.5376
+  },
+  "_b22s034": {
+   "mode": "HIGH",
+   "takeoff": 259,
+   "t_early": 0.07211095238095239,
+   "score_early": 32.273809523809526,
+   "t_max_early": 0.1,
+   "score_before": 54.21,
+   "score_late": 138.6818
+  },
+  "_b22s035": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07327,
+   "score_early": 32.069047619047616,
+   "t_max_early": 0.10544,
+   "score_before": null,
+   "score_late": 35.052800000000005
+  },
+  "_b22s036": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.10333666666666666,
+   "score_early": 32.37571428571429,
+   "t_max_early": 0.13209,
+   "score_before": null,
+   "score_late": 35.2922
+  },
+  "_b22s037": {
+   "mode": "HIGH",
+   "takeoff": 83,
+   "t_early": 0.07671714285714286,
+   "score_early": 32.37428571428571,
+   "t_max_early": 0.1,
+   "score_before": 57.806,
+   "score_late": 190.50120000000004
+  },
+  "_b22s038": {
+   "mode": "HIGH",
+   "takeoff": 242,
+   "t_early": 0.07572809523809523,
+   "score_early": 32.05142857142857,
+   "t_max_early": 0.1,
+   "score_before": 50.402,
+   "score_late": 179.4208
+  },
+  "_b22s039": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.0831547619047619,
+   "score_early": 32.013333333333335,
+   "t_max_early": 0.10211,
+   "score_before": null,
+   "score_late": 35.4404
+  },
+  "_b22s040": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.06988714285714286,
+   "score_early": 31.976666666666667,
+   "t_max_early": 0.1,
+   "score_before": null,
+   "score_late": 35.766
+  },
+  "_b22s041": {
+   "mode": "HIGH",
+   "takeoff": 115,
+   "t_early": 0.08279333333333333,
+   "score_early": 32.7047619047619,
+   "t_max_early": 0.10587,
+   "score_before": 74.574,
+   "score_late": 189.942
+  },
+  "_b22s042": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.0767252380952381,
+   "score_early": 32.36142857142857,
+   "t_max_early": 0.10865,
+   "score_before": null,
+   "score_late": 35.622600000000006
+  },
+  "_b22s043": {
+   "mode": "HIGH",
+   "takeoff": 239,
+   "t_early": 0.0774895238095238,
+   "score_early": 32.57095238095238,
+   "t_max_early": 0.10657,
+   "score_before": 58.42,
+   "score_late": 179.97159999999997
+  },
+  "_b22s044": {
+   "mode": "HIGH",
+   "takeoff": 163,
+   "t_early": 0.08239809523809524,
+   "score_early": 32.22714285714286,
+   "t_max_early": 0.10415,
+   "score_before": 59.05999999999999,
+   "score_late": 184.2952
+  },
+  "_b22s045": {
+   "mode": "HIGH",
+   "takeoff": 100,
+   "t_early": 0.07923666666666668,
+   "score_early": 32.470476190476184,
+   "t_max_early": 0.10458,
+   "score_before": 46.172,
+   "score_late": 188.5198
+  },
+  "_b22s046": {
+   "mode": "HIGH",
+   "takeoff": 72,
+   "t_early": 0.08979,
+   "score_early": 32.710476190476186,
+   "t_max_early": 0.1,
+   "score_before": 62.076,
+   "score_late": 184.57600000000002
+  },
+  "_b22s047": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.09391000000000001,
+   "score_early": 32.362857142857145,
+   "t_max_early": 0.11979,
+   "score_before": null,
+   "score_late": 35.400999999999996
+  },
+  "_b22s048": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07861238095238096,
+   "score_early": 32.61571428571429,
+   "t_max_early": 0.10867,
+   "score_before": null,
+   "score_late": 36.8544
+  },
+  "_b22s049": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.09162142857142859,
+   "score_early": 32.3247619047619,
+   "t_max_early": 0.10062,
+   "score_before": null,
+   "score_late": 35.4184
+  },
+  "_b22s050": {
+   "mode": "HIGH",
+   "takeoff": 177,
+   "t_early": 0.08236190476190475,
+   "score_early": 32.51238095238095,
+   "t_max_early": 0.1,
+   "score_before": 67.864,
+   "score_late": 192.27
+  },
+  "_b22s051": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.08572238095238097,
+   "score_early": 32.78190476190477,
+   "t_max_early": 0.10783,
+   "score_before": null,
+   "score_late": 35.0436
+  },
+  "_b22s052": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.08263571428571428,
+   "score_early": 32.16619047619048,
+   "t_max_early": 0.1081,
+   "score_before": null,
+   "score_late": 35.3796
+  },
+  "_b22s053": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.06950047619047618,
+   "score_early": 32.12619047619047,
+   "t_max_early": 0.10549,
+   "score_before": null,
+   "score_late": 35.4986
+  },
+  "_b22s054": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07412857142857143,
+   "score_early": 32.444761904761904,
+   "t_max_early": 0.10223,
+   "score_before": null,
+   "score_late": 35.2388
+  },
+  "_b22s055": {
+   "mode": "HIGH",
+   "takeoff": 154,
+   "t_early": 0.06697142857142858,
+   "score_early": 32.16285714285715,
+   "t_max_early": 0.1,
+   "score_before": 60.806,
+   "score_late": 190.56260000000006
+  },
+  "_b22s056": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.0890704761904762,
+   "score_early": 32.52428571428571,
+   "t_max_early": 0.10998,
+   "score_before": null,
+   "score_late": 35.1222
+  },
+  "_b22s057": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07116857142857144,
+   "score_early": 32.56285714285713,
+   "t_max_early": 0.1,
+   "score_before": null,
+   "score_late": 35.3104
+  },
+  "_b22s058": {
+   "mode": "HIGH",
+   "takeoff": 46,
+   "t_early": 0.08857523809523811,
+   "score_early": 32.191428571428574,
+   "t_max_early": 0.11346,
+   "score_before": 86.03,
+   "score_late": 195.95000000000005
+  },
+  "_b22s059": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.08564190476190477,
+   "score_early": 32.83095238095238,
+   "t_max_early": 0.10771,
+   "score_before": null,
+   "score_late": 35.3568
+  },
+  "_b22s060": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.06716809523809524,
+   "score_early": 32.28,
+   "t_max_early": 0.10286,
+   "score_before": null,
+   "score_late": 35.3698
+  },
+  "_b22s061": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07834238095238094,
+   "score_early": 32.32714285714286,
+   "t_max_early": 0.11335,
+   "score_before": null,
+   "score_late": 35.603199999999994
+  },
+  "_b22s062": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07737666666666665,
+   "score_early": 32.16952380952381,
+   "t_max_early": 0.10833,
+   "score_before": null,
+   "score_late": 35.564800000000005
+  },
+  "_b22s063": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07349142857142857,
+   "score_early": 32.563809523809525,
+   "t_max_early": 0.10073,
+   "score_before": null,
+   "score_late": 35.290400000000005
+  },
+  "_b22s064": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.06928333333333332,
+   "score_early": 32.2247619047619,
+   "t_max_early": 0.1029,
+   "score_before": null,
+   "score_late": 35.37
+  },
+  "_b22s065": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07448333333333333,
+   "score_early": 32.25095238095238,
+   "t_max_early": 0.10196,
+   "score_before": null,
+   "score_late": 35.747
+  },
+  "_b22s066": {
+   "mode": "HIGH",
+   "takeoff": 214,
+   "t_early": 0.08693666666666666,
+   "score_early": 32.78857142857142,
+   "t_max_early": 0.1112,
+   "score_before": 43.59,
+   "score_late": 184.10139999999996
+  },
+  "_b22s067": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07467142857142857,
+   "score_early": 32.46952380952381,
+   "t_max_early": 0.10015,
+   "score_before": null,
+   "score_late": 35.4214
+  },
+  "_b22s068": {
+   "mode": "MID",
+   "takeoff": 280,
+   "t_early": 0.08433142857142857,
+   "score_early": 32.22,
+   "t_max_early": 0.10017,
+   "score_before": 78.464,
+   "score_late": 84.8626
+  },
+  "_b22s069": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.0724942857142857,
+   "score_early": 32.43761904761905,
+   "t_max_early": 0.10377,
+   "score_before": null,
+   "score_late": 35.4788
+  },
+  "_b22s070": {
+   "mode": "LOW",
+   "takeoff": 290,
+   "t_early": 0.08608761904761905,
+   "score_early": 32.47476190476191,
+   "t_max_early": 0.1,
+   "score_before": 74.006,
+   "score_late": 58.3144
+  },
+  "_b22s071": {
+   "mode": "HIGH",
+   "takeoff": 247,
+   "t_early": 0.0786890476190476,
+   "score_early": 32.300000000000004,
+   "t_max_early": 0.10172,
+   "score_before": 55.989999999999995,
+   "score_late": 176.0514
+  },
+  "_b22s072": {
+   "mode": "HIGH",
+   "takeoff": 131,
+   "t_early": 0.06979476190476189,
+   "score_early": 32.05,
+   "t_max_early": 0.1,
+   "score_before": 56.181999999999995,
+   "score_late": 187.54139999999998
+  },
+  "_b22s073": {
+   "mode": "HIGH",
+   "takeoff": 62,
+   "t_early": 0.0722057142857143,
+   "score_early": 32.52333333333333,
+   "t_max_early": 0.10468,
+   "score_before": 48.424,
+   "score_late": 193.42520000000002
+  },
+  "_b22s074": {
+   "mode": "HIGH",
+   "takeoff": 164,
+   "t_early": 0.07327857142857143,
+   "score_early": 31.94190476190476,
+   "t_max_early": 0.10656,
+   "score_before": 45.232,
+   "score_late": 190.3788
+  },
+  "_b22s075": {
+   "mode": "HIGH",
+   "takeoff": 259,
+   "t_early": 0.07409952380952381,
+   "score_early": 32.37809523809524,
+   "t_max_early": 0.101,
+   "score_before": 46.622,
+   "score_late": 133.52339999999998
+  },
+  "_b22s076": {
+   "mode": "HIGH",
+   "takeoff": 189,
+   "t_early": 0.08388571428571429,
+   "score_early": 32.38761904761905,
+   "t_max_early": 0.1,
+   "score_before": 57.574,
+   "score_late": 190.10920000000002
+  },
+  "_b22s077": {
+   "mode": "HIGH",
+   "takeoff": 32,
+   "t_early": 0.07411857142857144,
+   "score_early": 32.80047619047618,
+   "t_max_early": 0.1,
+   "score_before": 54.434000000000005,
+   "score_late": 188.08699999999996
+  },
+  "_b22s078": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07096857142857142,
+   "score_early": 32.43142857142857,
+   "t_max_early": 0.1,
+   "score_before": null,
+   "score_late": 35.2618
+  },
+  "_b22s079": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.08134952380952382,
+   "score_early": 32.38476190476191,
+   "t_max_early": 0.10117,
+   "score_before": null,
+   "score_late": 35.4634
+  },
+  "_b22s080": {
+   "mode": "HIGH",
+   "takeoff": 237,
+   "t_early": 0.07787142857142856,
+   "score_early": 32.39142857142857,
+   "t_max_early": 0.1,
+   "score_before": 56.346000000000004,
+   "score_late": 180.09639999999996
+  },
+  "_b22s081": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.08234047619047617,
+   "score_early": 32.23428571428572,
+   "t_max_early": 0.1032,
+   "score_before": null,
+   "score_late": 35.0252
+  },
+  "_b22s082": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.06930904761904762,
+   "score_early": 32.13047619047619,
+   "t_max_early": 0.1,
+   "score_before": null,
+   "score_late": 35.7094
+  },
+  "_b22s083": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.09104761904761906,
+   "score_early": 32.63047619047619,
+   "t_max_early": 0.11181,
+   "score_before": null,
+   "score_late": 35.577000000000005
+  },
+  "_b22s084": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07259428571428571,
+   "score_early": 32.28333333333333,
+   "t_max_early": 0.1,
+   "score_before": null,
+   "score_late": 35.4102
+  },
+  "_b22s085": {
+   "mode": "HIGH",
+   "takeoff": 187,
+   "t_early": 0.07585142857142857,
+   "score_early": 31.877142857142854,
+   "t_max_early": 0.11206,
+   "score_before": 46.366,
+   "score_late": 187.06100000000004
+  },
+  "_b22s086": {
+   "mode": "HIGH",
+   "takeoff": 110,
+   "t_early": 0.07971571428571428,
+   "score_early": 32.364285714285714,
+   "t_max_early": 0.10475,
+   "score_before": 87.38400000000001,
+   "score_late": 187.73860000000005
+  },
+  "_b22s087": {
+   "mode": "HIGH",
+   "takeoff": 133,
+   "t_early": 0.0655647619047619,
+   "score_early": 32.171904761904756,
+   "t_max_early": 0.1,
+   "score_before": 51.190000000000005,
+   "score_late": 189.52880000000002
+  },
+  "_b22s088": {
+   "mode": "HIGH",
+   "takeoff": 101,
+   "t_early": 0.07738904761904762,
+   "score_early": 32.44285714285714,
+   "t_max_early": 0.1,
+   "score_before": 57.06600000000001,
+   "score_late": 190.1318
+  },
+  "_b22s089": {
+   "mode": "HIGH",
+   "takeoff": 29,
+   "t_early": 0.08973380952380952,
+   "score_early": 32.0847619047619,
+   "t_max_early": 0.11686,
+   "score_before": 43.194,
+   "score_late": 189.21740000000005
+  },
+  "_b22s090": {
+   "mode": "HIGH",
+   "takeoff": 212,
+   "t_early": 0.09305904761904764,
+   "score_early": 32.42047619047619,
+   "t_max_early": 0.11067,
+   "score_before": 44.022,
+   "score_late": 186.31419999999997
+  },
+  "_b22s091": {
+   "mode": "HIGH",
+   "takeoff": 120,
+   "t_early": 0.07967333333333333,
+   "score_early": 32.402857142857144,
+   "t_max_early": 0.10292,
+   "score_before": 51.56999999999999,
+   "score_late": 192.151
+  },
+  "_b22s092": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07929619047619048,
+   "score_early": 32.03285714285714,
+   "t_max_early": 0.10186,
+   "score_before": null,
+   "score_late": 35.232
+  },
+  "_b22s093": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.07847238095238096,
+   "score_early": 32.38476190476191,
+   "t_max_early": 0.1049,
+   "score_before": null,
+   "score_late": 35.04600000000001
+  },
+  "_b22s094": {
+   "mode": "LOW",
+   "takeoff": 298,
+   "t_early": 0.0631,
+   "score_early": 31.873809523809523,
+   "t_max_early": 0.1,
+   "score_before": 55.556,
+   "score_late": 39.445
+  },
+  "_b22s095": {
+   "mode": "MID",
+   "takeoff": 279,
+   "t_early": 0.07178523809523808,
+   "score_early": 32.230000000000004,
+   "t_max_early": 0.1029,
+   "score_before": 74.268,
+   "score_late": 85.35799999999999
+  },
+  "_b22s096": {
+   "mode": "HIGH",
+   "takeoff": 47,
+   "t_early": 0.07648238095238097,
+   "score_early": 32.334761904761905,
+   "t_max_early": 0.10479,
+   "score_before": 69.47,
+   "score_late": 184.12479999999996
+  },
+  "_b22s097": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.08451809523809523,
+   "score_early": 32.61,
+   "t_max_early": 0.10762,
+   "score_before": null,
+   "score_late": 34.95140000000001
+  },
+  "_b22s098": {
+   "mode": "HIGH",
+   "takeoff": 159,
+   "t_early": 0.08213285714285716,
+   "score_early": 32.39333333333333,
+   "t_max_early": 0.10429,
+   "score_before": 51.91600000000001,
+   "score_late": 191.4326
+  },
+  "_b22s099": {
+   "mode": "LOW",
+   "takeoff": null,
+   "t_early": 0.08104666666666666,
+   "score_early": 32.46333333333333,
+   "t_max_early": 0.10805,
+   "score_before": null,
+   "score_late": 35.0266
+  }
+ },
+ "HIGH": {
+  "n": 43,
+  "t_early": 0.07820890365448506,
+  "score_early": 32.35745293466224,
+  "t_max_early": 0.10378581395348838,
+  "score_late": 185.24169767441862,
+  "takeoff_gen": {
+   "median": 131.0,
+   "q": [
+    46.2,
+    241.4
+   ]
+  },
+  "score_before_takeoff": 55.98874418604651
+ },
+ "LOW": {
+  "n": 55,
+  "t_early": 0.07897388744588744,
+  "score_early": 32.336207792207794,
+  "t_max_early": 0.10475472727272726,
+  "score_late": 36.12037818181818
+ },
+ "LOW_ever_crossed_0.5": 3
+}

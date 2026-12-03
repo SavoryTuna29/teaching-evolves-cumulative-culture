@@ -1,0 +1,124 @@
+{
+ "runs": {
+  "NC_N50": [
+   "k3_TEVO_NC_K60_N50_b28b_?/_b28n*"
+  ],
+  "NC_N200": [
+   "k3_TEVO_NC_K60_N200_b28b_?/_b28n*"
+  ]
+ },
+ "fields": [
+  {
+   "arms": [
+    "NC_N50"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "NC_N50"
+   ],
+   "key": "CUM",
+   "value": 0
+  },
+  {
+   "arms": [
+    "NC_N50"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "NC_N50"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "NC_N50"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "NC_N50"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "NC_N50"
+   ],
+   "key": "N",
+   "value": 50
+  },
+  {
+   "arms": [
+    "NC_N200"
+   ],
+   "key": "STRICT_BUDGET",
+   "value": 1
+  },
+  {
+   "arms": [
+    "NC_N200"
+   ],
+   "key": "CUM",
+   "value": 0
+  },
+  {
+   "arms": [
+    "NC_N200"
+   ],
+   "key": "TEACH",
+   "value": 1
+  },
+  {
+   "arms": [
+    "NC_N200"
+   ],
+   "key": "IMIT",
+   "value": 1
+  },
+  {
+   "arms": [
+    "NC_N200"
+   ],
+   "key": "T_FIXED",
+   "value": -1.0
+  },
+  {
+   "arms": [
+    "NC_N200"
+   ],
+   "key": "K_T",
+   "value": 60.0
+  },
+  {
+   "arms": [
+    "NC_N200"
+   ],
+   "key": "N",
+   "value": 200
+  }
+ ],
+ "differ": [
+  [
+   "NC_N50",
+   "NC_N200"
+  ]
+ ],
+ "arm_tokens": {
+  "NC_N50": [
+   "N50"
+  ],
+  "NC_N200": [
+   "N200"
+  ]
+ }
+}

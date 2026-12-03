@@ -1,0 +1,44 @@
+[
+ {
+  "out": "k3_TEVO_NC_K60_N200_b28b_0",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO_NC",
+   "--tags",
+   "_b28n00,_b28n01,_b28n02,_b28n03,_b28n04,_b28n05,_b28n06,_b28n07,_b28n08,_b28n09",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=200"
+  ]
+ },
+ {
+  "out": "k3_TEVO_NC_K60_N200_b28b_1",
+  "script": "k3_sim.py",
+  "kind": "cpu",
+  "ram": 0.3,
+  "hosts": [
+   "msi"
+  ],
+  "args": [
+   "--arm",
+   "TEVO_NC",
+   "--tags",
+   "_b28n10,_b28n11,_b28n12,_b28n13,_b28n14,_b28n15,_b28n16,_b28n17,_b28n18,_b28n19",
+   "--gens",
+   "1000",
+   "--set",
+   "STRICT_BUDGET=1",
+   "K_T=60",
+   "N=200"
+  ]
+ }
+]

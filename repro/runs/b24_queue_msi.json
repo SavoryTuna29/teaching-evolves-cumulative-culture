@@ -1,0 +1,192 @@
+[
+{
+"out": "k3_TEVO_K60_b24_0",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"msi"
+],
+"args": [
+"--arm",
+"TEVO",
+"--tags",
+"_b24s000,_b24s001,_b24s002,_b24s003,_b24s004,_b24s005,_b24s006,_b24s007,_b24s008,_b24s009",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_K60_b24_1",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"msi"
+],
+"args": [
+"--arm",
+"TEVO",
+"--tags",
+"_b24s010,_b24s011,_b24s012,_b24s013,_b24s014,_b24s015,_b24s016,_b24s017,_b24s018,_b24s019",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_K60_b24_2",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"msi"
+],
+"args": [
+"--arm",
+"TEVO",
+"--tags",
+"_b24s020,_b24s021,_b24s022,_b24s023,_b24s024,_b24s025,_b24s026,_b24s027,_b24s028,_b24s029",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_K60_b24_3",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"msi"
+],
+"args": [
+"--arm",
+"TEVO",
+"--tags",
+"_b24s030,_b24s031,_b24s032,_b24s033,_b24s034,_b24s035,_b24s036,_b24s037,_b24s038,_b24s039",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_K60_b24_4",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"msi"
+],
+"args": [
+"--arm",
+"TEVO",
+"--tags",
+"_b24s040,_b24s041,_b24s042,_b24s043,_b24s044,_b24s045,_b24s046,_b24s047,_b24s048,_b24s049",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_K60_b24_5",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"msi"
+],
+"args": [
+"--arm",
+"TEVO",
+"--tags",
+"_b24s050,_b24s051,_b24s052,_b24s053,_b24s054,_b24s055,_b24s056,_b24s057,_b24s058,_b24s059",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_K60_b24_6",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"msi"
+],
+"args": [
+"--arm",
+"TEVO",
+"--tags",
+"_b24s060,_b24s061,_b24s062,_b24s063,_b24s064,_b24s065,_b24s066,_b24s067,_b24s068,_b24s069",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_K60_b24_7",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"msi"
+],
+"args": [
+"--arm",
+"TEVO",
+"--tags",
+"_b24s070,_b24s071,_b24s072,_b24s073,_b24s074,_b24s075,_b24s076,_b24s077,_b24s078,_b24s079",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_K60_b24_8",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"msi"
+],
+"args": [
+"--arm",
+"TEVO",
+"--tags",
+"_b24s080,_b24s081,_b24s082,_b24s083,_b24s084,_b24s085,_b24s086,_b24s087,_b24s088,_b24s089",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+},
+{
+"out": "k3_TEVO_K60_b24_9",
+"script": "k3_sim.py",
+"kind": "cpu",
+"ram": 0.2,
+"hosts": [
+"msi"
+],
+"args": [
+"--arm",
+"TEVO",
+"--tags",
+"_b24s090,_b24s091,_b24s092,_b24s093,_b24s094,_b24s095,_b24s096,_b24s097,_b24s098,_b24s099",
+"--gens",
+"1000",
+"--set",
+"K_T=60"
+]
+}
+]

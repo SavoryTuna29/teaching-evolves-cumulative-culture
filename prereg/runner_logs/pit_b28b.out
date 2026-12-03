@@ -1,0 +1,5 @@
+08:41:06 start k3_TEVO_NC_K60_N50_b28b_0 (cap 3, floor 6144 MB, pid 560223)
+08:41:20 start k3_TEVO_NC_K60_N50_b28b_1 (cap 3, floor 6144 MB, pid 560286)
+08:41:46 done k3_TEVO_NC_K60_N50_b28b_0 rc 0
+08:42:00 done k3_TEVO_NC_K60_N50_b28b_1 rc 0
+08:42:00 queue runs/b28b_queue_pit.json finished

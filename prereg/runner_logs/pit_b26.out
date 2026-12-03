@@ -1,0 +1,21 @@
+07:56:28 start k3_TEVO_NC_K60_b26_0 (cap 3, floor 6144 MB, pid 552494)
+07:56:42 start k3_TEVO_NC_K60_b26_1 (cap 3, floor 6144 MB, pid 552555)
+07:57:06 start k3_TEVO_NC_K60_b26_2 (cap 3, floor 6144 MB, pid 552649)
+07:58:20 done k3_TEVO_NC_K60_b26_0 rc 0
+07:58:24 start k3_TEVO_NC_K60_b26_3 (cap 3, floor 6144 MB, pid 552872)
+07:58:35 done k3_TEVO_NC_K60_b26_1 rc 0
+07:58:39 start k3_TEVO_NC_K60_b26_4 (cap 3, floor 6144 MB, pid 552933)
+07:58:49 done k3_TEVO_NC_K60_b26_2 rc 0
+07:58:53 start k3_TEVO_NC_K60_b26_5 (cap 3, floor 6144 MB, pid 553006)
+08:00:07 done k3_TEVO_NC_K60_b26_3 rc 0
+08:00:11 start k3_TEVO_NC_K60_b26_6 (cap 3, floor 6144 MB, pid 553288)
+08:00:21 done k3_TEVO_NC_K60_b26_4 rc 0
+08:00:25 start k3_TEVO_NC_K60_b26_7 (cap 3, floor 6144 MB, pid 553355)
+08:00:35 done k3_TEVO_NC_K60_b26_5 rc 0
+08:00:39 start k3_TEVO_NC_K60_b26_8 (cap 3, floor 6144 MB, pid 553421)
+08:01:53 done k3_TEVO_NC_K60_b26_6 rc 0
+08:01:57 start k3_TEVO_NC_K60_b26_9 (cap 3, floor 6144 MB, pid 553594)
+08:02:07 done k3_TEVO_NC_K60_b26_7 rc 0
+08:02:12 done k3_TEVO_NC_K60_b26_8 rc 0
+08:03:16 done k3_TEVO_NC_K60_b26_9 rc 0
+08:03:16 queue runs/b26_queue_pit.json finished

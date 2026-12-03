@@ -1,0 +1,25 @@
+07:33:28 remote pool start: 10 jobs 
+07:33:30 checkout sync msi 06fdae89 want 06fdae89 OK
+07:33:30 start k3_TEVO_K60_b24_0 cpu on msi (free 11.2 GB) commit 06fdae89  threads=1
+07:35:01 start k3_TEVO_K60_b24_1 cpu on msi (free 11.1 GB) commit 06fdae89  threads=1
+07:36:08 done k3_TEVO_K60_b24_0 on msi 2.6 min
+07:36:41 checkout sync msi 1f4b0cdb want 1f4b0cdb OK
+07:36:41 start k3_TEVO_K60_b24_2 cpu on msi (free 11.1 GB) commit 1f4b0cdb  threads=1
+07:37:38 done k3_TEVO_K60_b24_1 on msi 2.6 min
+07:38:19 start k3_TEVO_K60_b24_3 cpu on msi (free 11.1 GB) commit 1f4b0cdb  threads=1
+07:39:16 done k3_TEVO_K60_b24_2 on msi 2.6 min
+07:39:57 start k3_TEVO_K60_b24_4 cpu on msi (free 11.1 GB) commit 1f4b0cdb  threads=1
+07:40:54 done k3_TEVO_K60_b24_3 on msi 2.6 min
+07:41:35 start k3_TEVO_K60_b24_5 cpu on msi (free 11.1 GB) commit 1f4b0cdb  threads=1
+07:42:32 done k3_TEVO_K60_b24_4 on msi 2.6 min
+07:43:15 checkout sync msi 9d809760 want 9d809760 OK
+07:43:15 start k3_TEVO_K60_b24_6 cpu on msi (free 11.1 GB) commit 9d809760  threads=1
+07:44:12 done k3_TEVO_K60_b24_5 on msi 2.6 min
+07:44:53 start k3_TEVO_K60_b24_7 cpu on msi (free 11.1 GB) commit 9d809760  threads=1
+07:45:50 done k3_TEVO_K60_b24_6 on msi 2.6 min
+07:46:31 start k3_TEVO_K60_b24_8 cpu on msi (free 11.1 GB) commit 9d809760  threads=1
+07:47:38 done k3_TEVO_K60_b24_7 on msi 2.8 min
+07:48:09 start k3_TEVO_K60_b24_9 cpu on msi (free 11.1 GB) commit 9d809760  threads=1
+07:49:06 done k3_TEVO_K60_b24_8 on msi 2.6 min
+07:50:44 done k3_TEVO_K60_b24_9 on msi 2.6 min
+07:50:54 ACCOUNT submitted 10 | completed 10 {'msi': 10} | failed 0 | missing 0

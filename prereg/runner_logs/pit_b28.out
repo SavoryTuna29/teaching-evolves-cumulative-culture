@@ -1,0 +1,11 @@
+08:37:50 start k3_TEVO_K60_N200_b28_0 (cap 3, floor 6144 MB, pid 559676)
+08:38:04 start k3_TEVO_K60_N200_b28_1 (cap 3, floor 6144 MB, pid 559738)
+08:38:18 start k3_TEVO_K60_N50_b28_0 (cap 3, floor 6144 MB, pid 559826)
+08:39:11 done k3_TEVO_K60_N50_b28_0 rc 0
+08:39:15 start k3_TEVO_K60_N50_b28_1 (cap 3, floor 6144 MB, pid 559965)
+08:40:07 done k3_TEVO_K60_N50_b28_1 rc 0
+08:40:11 start k3_TEVO_K60_N50_b28_2 (cap 3, floor 6144 MB, pid 560102)
+08:40:55 done k3_TEVO_K60_N200_b28_1 rc 0
+08:40:55 done k3_TEVO_K60_N200_b28_0 rc 0
+08:40:55 done k3_TEVO_K60_N50_b28_2 rc 0
+08:40:55 queue runs/b28_queue_pit.json finished
